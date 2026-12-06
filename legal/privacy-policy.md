@@ -4,1265 +4,291 @@ title: Privacy Policy
 
 # Introduction
 
-**Last updated:** 15 Mar 2026 \
-**Company:** Help Nearby Pty Ltd \
-**Address:** Unit 2201, 10 Atchison Street, St Leonards NSW 2065  \
-**Email:** contact@helpnearby.com.au
+**Last updated:** 07 Dec 2026 \
+**Company:** Help Nearby Pty Ltd (ACN 692 636 963 / ABN 97 692 636 963) \
+**Address:** Unit 2201, 10 Atchison Street, St Leonards NSW 2065, Australia \
+**Email:** [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au)
 
-Help Nearby Pty Ltd (“Help Nearby”, “we”, “us”, “our”) is committed to providing quality services to you and this policy outlines our ongoing obligations to you in respect of how we manage your Personal Information.
-The Australian Privacy Principles (APPs) govern the way in which we collect, use, disclose, store, secure, and dispose of your Personal Information. This Policy applies to all users of our services, including:
+Help Nearby Pty Ltd ("Help Nearby", "we", "us", "our") is committed to protecting your privacy and managing Personal Information in an open and transparent way.
 
-* customers seeking services
+We comply with the **Australian Privacy Principles (APPs)** contained in the *Privacy Act 1988* (Cth) (**Privacy Act**), including the Automated Decision-Making transparency obligations (APPs 1.7–1.9) introduced by the *Privacy and Other Legislation Amendment Act 2024* (Cth). A copy of the Australian Privacy Principles may be obtained from the Office of the Australian Information Commissioner (OAIC) at [https://www.oaic.gov.au/](https://www.oaic.gov.au/).
 
-* service providers, and businesses listing services
+This Privacy Policy applies to all individuals whose Personal Information is handled in connection with our website ([https://www.helpnearby.com.au/](https://www.helpnearby.com.au/)), **Provider Studio** CRM and invoicing software, **Quote Links** (`/e/...`), **Invoice Links** (`/i/...`), **Public Provider Pages** (`/@handle`, `/providers/...`, and curated Unclaimed Listings), **AI Assistant / MCP integrations**, and our iOS, Android, and progressive web applications (together, the **Platform**), including:
 
-* business admins and employees
+* **Service Providers** (sole traders, company directors, and account owners);
+* **Team Members** (managers, dispatchers, workers, and accountants invited to a Business Workspace);
+* **Customers and Direct Clients** (homeowners, tenants, landlords, property managers, and commercial clients whose enquiries, quotes, jobs, properties, or invoices are managed through Provider Studio);
+* **Business owners** whose publicly available business details appear on an Unclaimed Listing; and
+* **Visitors** browsing our public website pages.
 
-* visitors to our website and mobile apps
-A copy of the Australian Privacy Principles may be obtained from the website of The Office of the Australian Information Commissioner at https://www.oaic .gov.au/.
-This Privacy Policy should be read together with our Terms of Service, which govern your use of the Platform. In the event of any inconsistency between this Privacy Policy and the Terms of Service regarding the handling of Personal Information, this Privacy Policy prevails otherwise the Terms of Service prevails.
+This Privacy Policy should be read together with our **Terms of Service** and **Cancellation & Refund Policy**. Where an inconsistency arises regarding the handling of Personal Information, this Privacy Policy prevails.
 
-##	Our APP Compliance Commitment
-Help Nearby is bound by the Australian Privacy Principles (APPs) contained in the Privacy Act 1988 (Cth). This Privacy Policy sets out how we comply with each APP:
+## Summary of Our APP Compliance
 
-* APP 1 (Open and transparent management): Sections 1, 18
-
-* APP 2 (Anonymity and pseudonymity): Users browsing the Platform without 
-
-* an Account may do so without identifying themselves, to the extent practicable 
-
-* (subject to cookies and analytics in Section 3.9). Account creation requires 
-
-* real identity for safety, verification, payment, and legal compliance purposes, 
-
-* making anonymity or pseudonymity impracticable for registered users (APP 2.3).
-
-* APP 3 (Collection of solicited personal information): Sections 2, 3, 3.10, 5
-
-* APP 4 (Dealing with unsolicited personal information): Applies in limited 
-  circumstances where we receive personal information we did not solicit 
-  (including via web scraping of publicly available sources). See Sections 3.11 
-  and 19. We apply APP 4 by:
-  
-* (i) determining whether collection would have been 
-  permitted under APP 3;
-  
-* (ii) de-identifying or destroying information that could not have been collected; and
-  
-* (iii) providing removal mechanisms in Section 16.1.
-
-* APP 5 (Notification of collection): Sections 2, 5, 5.1, 5.2
-
-* APP 6 (Use or disclosure): Sections 7, 8
-
-* APP 7 (Direct marketing): Section 7.6
-
-* APP 8 (Cross-border disclosure): Section 9
-
-* APP 9 (Government related identifiers): Not applicable 
-* we do not adopt 
-* government identifiers as our own
-
-* APP 10 (Quality of personal information): Section 15.5
-
-* APP 11 (Security and retention): Sections 10, 12
-
-* APP 12 (Access): Section 15
-
-* APP 13 (Correction): Section 15.5
-
-If you have questions about our APP compliance, contact our Privacy Officer at contact@helpnearby.com.au.
-
----
-
-# What Is Personal Information, and Why Do We Collect It?
-
-Personal Information is information or an opinion that identifies an individual. This Personal Information is obtained in many ways, including:
-
-
-* name
-
-* date of birth
-
-* Addresses entered
-
-* email
-
-* phone number
-
-* payment information
-
-* photographs
-
-* identification documents
-
-* location information
-
-* chat messages
-
-* device details
-
-* booking and job history
-
-We don’t guarantee website links or the privacy policies of authorised third parties.
-We collect your Personal Information for the primary purpose of providing our services to you, providing information to our clients, and marketing. We may also use your Personal Information for secondary purposes closely related to the primary purpose, in circumstances where you would reasonably expect such use or disclosure. You may unsubscribe from our mailing/marketing lists at any time by contacting us in writing.
-When we collect Personal Information, we will, where appropriate and where possible, explain to you why we are collecting the information and how we plan to use it.
-For the purposes of consumer rights and applicable protections, users may be classified as a Consumer or Small Business Customer as defined in our Terms of Service. These classifications may affect the extent of certain legal rights available to you in connection with our Platform.
+* **APP 1 (Open and transparent management):** Set out across this Policy, including our Automated Decision-Making disclosures in the section titled *"Automated Decision-Making & AI Transparency"*.
+* **APP 2 (Anonymity and pseudonymity):** Visitors may browse public pages without identifying themselves (and may opt out of public-page analytics via our privacy banner). However, creating an Account, onboarding for Stripe payouts, or approving a Quote Link / paying an Invoice Link requires real identity and contact details for contract formation, tax invoicing, fraud prevention, and legal compliance (APP 2.2).
+* **APP 3 & APP 4 (Collection of solicited and unsolicited information):** Set out in *"Information We Collect"* and *"Publicly Sourced Information & Unclaimed Listings"*.
+* **APP 5 (Notification of collection):** Set out in *"How We Collect Personal Information"* and *"CRM Client Data & Data Imports"*.
+* **APP 6 (Use or disclosure):** Set out in *"Why We Collect & Use Personal Information"* and *"When We Disclose Personal Information & Overseas Transfers"*.
+* **APP 7 (Direct marketing):** Set out in *"Direct Marketing & Spam Act Compliance"* (including our **5-business-day** opt-out rule and one-click unsubscribe mechanism).
+* **APP 8 (Cross-border disclosure):** Set out in *"Overseas Disclosures & Third-Party Processors"*.
+* **APP 9 (Government-related identifiers):** While we record Australian Business Numbers (ABNs) and optional contractor/trade licence numbers for tax invoicing and business verification, we do not adopt any government-related identifier of an individual as our own system identifier.
+* **APP 10 & APP 11 (Quality, security, and retention):** Set out in *"Security & Data Breach Notification"* and *"Data Retention & De-identification"*.
+* **APP 12 & APP 13 (Access and correction):** Set out in *"Accessing, Correcting & Deleting Your Personal Information"*.
 
 ---
 
 # Information We Collect
 
-We collect the following categories of information:
-
-## Basic Contact Information
-
-
-* Name
-
-* Email address
-
-* Phone number
-
-* Addresses
-
-
-## Identity Verification & Licensing
-
-For service providers and businesses, we may collect:
-
-* government-issued ID
-
-* trade licenses
-
-* accreditations
-
-* insurance certificates
-
-* company registration details
-
-* employee details (if applicable)
-
-* Business ABN
-
-* GST Status 
-
-
-## Profile Information
-
-
-* business name
-
-* services offered
-
-* Profile and service photos
-
-* service descriptions
-
-* availability schedules
-
-* employee rosters (for business accounts)
-
-
-## Booking & Job Information
-
-
-* job requests and details
-
-* job location
-
-* availability
-
-* before/after photos
-
-* change order details
-
-* receipts and transaction history
-
-* reviews and ratings
-
-* photos (if provided)
-
-
-## Chat & Communication Data
-
-
-* messages exchanged between users and service providers
-
-* timestamps
-
-* attachments (images, documents)
-
-Chats are not private and may be reviewed by Help Nearby staff to ensure platform safety and compliance, including for safety, fraud prevention, and resolving disputes.
-
-## Payment Information
-
-Processed through Stripe and Stripe Connect:
-
-* payment method
-
-* transaction IDs
-
-* Payment status
-
-* payout information for service providers
-
-* billing address
-Help Nearby does not store credit card numbers/payment methods used. This may not apply to third parties that we use, such as Stripe or Stripe Connect.
-
-
-## Location Information
-
-We may collect:
-
-* the address you enter when booking
-
-* suburb or region for service provider listings
-We do not track GPS location unless explicitly provided by the user. 
-
-
-## Device & Technical Data
-
-Through Expo, Vercel, and other analytics tools:
-
-* IP address
-
-* device type
-
-* operating system
-
-* browser type
-
-* app version
-
-* error logs
-
-* usage analytics
-
-
-## Cookies & Analytics
-
-Using Google Analytics, we collect anonymous usage statistics for improving our platform. Cookies may store:
-
-* preferences
-
-* session data
-
-* referral information
+"Personal Information" has the meaning given in the Privacy Act: information or an opinion about an identified individual, or an individual who is reasonably identifiable. Depending on how you interact with the Platform, we collect the following categories of information.
+
+## Service Providers & Team Members
+
+* **Account & Contact Details:** Full name, email address, mobile phone number, login credentials (hashed), OAuth sign-in identifiers (Google or Sign in with Apple), and notification preferences.
+* **Business & Tax Details:** Trading name(s), legal entity name, 11-digit Australian Business Number (ABN) and ABR entity status/type, GST registration status (synchronised across workspaces sharing the same ABN), optional contractor/trade licence number (displayed on Public Provider Pages, Quote Links, Invoice Links, and PDF receipts when entered), business address, service radius, and custom Provider Terms.
+* **Team, Scheduling & Costing Details:** Team Member names, email addresses, phone numbers, assigned workspace roles (`owner`, `manager`, `dispatcher`, `worker`, `accountant`), shift availability, job assignments, external calendar sync links, and internal job costing metadata (such as hourly labour rates, job durations, worker counts, travel distances, and fee breakdowns).
+* **Worker Field & GPS Location Data:** When a Service Provider or Team Member triggers **Clock In**, **Clock Out**, or an **"On My Way"** arrival alert in our mobile App or web browser, we collect the timestamp and the **device's point-in-time GPS coordinates** (`latitude` and `longitude`) to log job attendance and calculate live driving ETA via Mapbox. We do **not** continuously track worker GPS location in the background when the app is idle.
+* **Payout, Expense & Accounting Records:** Stripe Connected Account ID, payout readiness status, bank account last-4 digits/summary metadata returned by Stripe, weekly payout batch records, uploaded business expense records and receipt images/PDFs (`expense-receipts`), financial summaries, and Tax & BAS ledger exports. *(Full identity verification documents and full bank account credentials for payouts are collected and stored directly by Stripe Connect, not on Help Nearby's servers.)*
+* **Claim Verification Documents:** Where a business owner claims an Unclaimed Listing via manual review rather than instant email verification, we collect the supporting ownership proof document uploaded to our private `claim-documents` storage bucket.
+* **AI Configuration & Audit Logs:** Brand voice presets, sample message exemplars, business rules/policies, scoped OAuth/MCP client names, permission scopes and token hashes, Standing Rule configurations, and command approval/undo history.
+
+## Customers & Direct Clients
+
+* **Contact & Identity Details:** Name, email address, phone number (normalised to E.164 format where applicable), company/agency name, additional linked contacts, and (for commercial clients or tax invoices of AUD \$1,000 or more) Customer ABN.
+* **Property, Enquiry & Site Access Details:** Service property address(es), suburb, postcode, coordinates, contact roles (e.g., homeowner, tenant, landlord, property manager), structured enquiry intake details (such as service type, frequency, property room counts, and special requests), and site access instructions (such as parking notes or lockbox/gate codes entered by you or your Service Provider).
+* **Quote, Job, Recurring Series & Invoice Records:** Quote packages and add-ons viewed or selected, decline reasons (if provided), typed full-name electronic signature, timestamped confirmation of agreement to Terms & Conditions together with a frozen snapshot of the Provider Terms text/URL (`approval_snapshot`), recurring job schedules, job checklists, arrival/before and completion/after job verification photos, tax invoices, credit notes (labelled as **Adjustment Notes** where GST-registered), payment method type (`Card`, `Bank transfer`, `Cash`), Stripe PaymentIntent references, receipt dispatch timestamps, and PDF receipts.
+* **Saved Cards (Registered Customer Accounts Only):** Stripe Customer ID and tokenised payment method references (`stripe_pm_id`). **Help Nearby never sees or stores raw credit/debit card numbers or CVV codes**—all card credentials are handled directly by Stripe.
+* **Reviews & Support Enquiries:** Verified customer ratings and review comments, dispute evidence uploads, and messages submitted via `/contact` or support email.
 
 ## Sensitive Information
 
-We do not generally collect sensitive information (such as health information, racial or ethnic origin, political opinions, religious beliefs, sexual orientation, or criminal records) except where:
+We do **not** intentionally collect Sensitive Information (such as racial or ethnic origin, political opinions, religious beliefs, sexual orientation, health or biometric data, or criminal records). Service Providers must not enter Sensitive Information about Customers into CRM notes or upload job photos depicting sensitive personal/medical items. If a business ownership document uploaded during a profile claim incidentally displays a government ID photo, access is restricted to authorised admin reviewers and deleted in accordance with our 90-day claim-document retention rule below.
 
-* it is reasonably necessary for our functions or activities;
+## Analytics, Cookies & Zero Tracking on Client Links
 
-* you have provided explicit consent; or
-
-* it is required or authorised by law.
-
-In limited circumstances, government-issued identity documents provided by Service Providers may inadvertently contain sensitive information (such as organ donor status or certain photo characteristics). We:
-
-* collect such documents only for identity verification purposes;
-
-* do not extract or use any sensitive information for other purposes;
-
-* restrict access to identity documents to authorized personnel only;
-
-* delete identity documents within 90 days after verification, unless 
-* retention is required by law; and
-
-* store identity documents with enhanced security measures.
-
-If you believe we have collected sensitive information about you, or if you wish to withdraw consent for its use, please contact us immediately at contact@helpnearby.com.au.
-
-
-## Information Collected from Public Sources
-We may collect certain business and contact information about Service Providers from publicly available sources, including:
-
-* business directories (e.g., Yellow Pages, True Local)
-
-* search engines (e.g., Google Business Profile, Bing Places)
-
-* social media business pages (e.g., Facebook Business Pages, LinkedIn)
-
-* government registries (e.g., ABN Lookup, trade licensing authorities, ASIC)
-
-* review platforms (e.g., Google Reviews, ProductReview.com.au)
-
-* business websites and public-facing listings
-
-Information we may collect from these sources includes:
-
-* business name and trading name
-
-* business address and service locations
-
-* phone number and email address (if publicly listed)
-
-* services offered and business descriptions
-
-* business hours and availability
-
-* customer reviews (not including the reviews text) and ratings (from public platforms)
-
-* trade licenses, ABN, and registration details
-
-* social media profiles and public posts
-
-Why we collect this information:
-
-* to create a comprehensive directory of service providers
-
-* to help customers find qualified local service providers
-
-* to pre-populate profile information for service providers who join the Platform
-
-* to verify business information provided by service providers
-
-* to improve search and matching algorithms
-
-Your rights regarding scraped information:
-If we have collected your business information from public sources and you:
-
-* wish to claim and update your profile, you may register as a Service Provider and claim the profile.
-
-* wish to correct inaccurate information, contact us at contact@helpnearby.com.au
-
-* wish to have your information removed from the Platform, submit a removal 
-  request to contact@helpnearby.com.au (we will process within 7 days)
-
-* believe collection was not reasonably expected or necessary, you may lodge 
-  a complaint under Section 18
-
-We take reasonable steps to ensure information collected from public sources is:
-
-* accurate and up-to-date (verified against multiple sources where possible)
-
-* relevant and not excessive for our purposes
-
-* used only for the purposes disclosed in this Privacy Policy
-
-However, we cannot guarantee the accuracy of all publicly sourced information. If you identify inaccurate information about your business, please contact us immediately.
-
-## Intellectual Property in Scraped Content:
-
-* We do not claim ownership of photos, logos, or content scraped from public sources
-
-* Such content is used under fair dealing for information purposes
-
-* If you own copyright in content displayed on your Unclaimed Listing and wish 
-  to have it removed, submit a copyright takedown notice under the Copyright 
-  Act 1968 (Cth) to contact@helpnearby.com.au, including:
-  
-* identification of the copyrighted work;
-  
-* location on our Platform (URL);
-  
-* proof of ownership; and
-  
-* your contact details.• Upon verification, we will remove copyrighted content within 7 days
-
-Note: Once you claim your profile or register as a Service Provider, your information becomes subject to Sections 3.1-3.11 (information you provide directly).
-
-
+* **Zero Tracking on Client Links (`/e/*`, `/i/*`, `/b/*`, `/jobs/t/*`, and `/quote-requests/t/*`):** Help Nearby **completely blocks** PostHog analytics and session recording, Google Tag Manager, Vercel Analytics, and marketing event beacons on Customer Quote Links (`/e/...`), Invoice Links (`/i/...`), booking links (`/b/...`), job tracking links (`/jobs/t/...`), and quote request links (`/quote-requests/t/...`). Only strictly necessary technical functionality required to render the page and process Stripe payments runs on those links.
+* **Public Marketing & Provider Pages (With Opt-Out Banner):** On our public marketing and Public Provider Pages (excluding the zero-tracking client links above and authenticated Studio/account/admin pages), we use analytics tools—including **PostHog** (with input masking enabled: `maskAllInputs: true`), **Google Tag Manager**, and **Vercel Analytics**—to measure page performance, feature interest, and usability. Visitors on public pages are presented with an **analytics opt-out banner** that stores their preference locally (`hn_analytics_consent` in browser storage) and immediately disables PostHog capturing/session replay, Google Tag Manager, and Vercel Analytics when opted out.
+* **Essential Cookies:** Authenticated routes use strictly necessary `httpOnly` session and workspace cookies (such as Supabase auth session cookies, `hn-provider-user`, active business selection, and guest verification tokens where applicable) to keep your session secure.
 
 ---
 
-# Cookies Rejection Option
+# CRM Client Data & Data Imports
 
-You can choose to refuse or disable cookies by adjusting your browser or device settings. Most browsers allow you to:
+## Our Role When Service Providers Upload Client Information
 
-* block all cookies
+Provider Studio functions as a B2B cloud CRM for independent Service Providers. Service Providers may enter Customer, enquiry, job, and property records manually or import existing records in bulk (via CSV, Excel `.xlsx`, JSON, or exports from ServiceM8, Tradify, Jobber, Xero, or Google Contacts), including multi-contact client records (homeowners, tenants, landlords, property managers), enquiries, historical jobs with invoice/payment status, services, checklists, policies, and expenses.
 
-* block third-party cookies
+When Help Nearby stores and processes **Provider Client Data** on behalf of a Service Provider:
 
-* delete existing cookies
+* we act strictly as a software service provider on the Service Provider's instructions;
+* we **never** sell Provider Client Data, combine it into a public lead-resale database, or use it to advertise competing Service Providers to those Customers; and
+* we require the Service Provider (under our Terms of Service) to ensure they have lawful authority and have given any collection notices required under APP 5 before uploading a Customer's or tenant's details or triggering SMS/email notifications.
 
-* receive a warning before cookies are stored
-
-Please note that disabling cookies may affect certain functionality of our website, including login sessions, saved preferences, and performance features.
-
-
-Instructions for managing cookies can be found in your browser’s help menu. Examples:
-
-
-* **Chrome:** Settings → Privacy and Security → Cookies and Other Site Data  
-
-* **Safari:** Preferences → Privacy  
-
-* **Firefox:** Options → Privacy & Security → Cookies and Site Data  
+If a Service Provider sends you a Quote Link or Invoice Link through Help Nearby and you later choose to sign in or create a Help Nearby Customer Account using the same email address, your past quotes, jobs, and GST receipts associated with that email will be accessible in your Customer Account history.
 
 ---
 
-# How We Collect Information
-We collect Personal Information when you:
+# Publicly Sourced Information & Unclaimed Listings
 
-* create an account
+Help Nearby maintains a curated set of informational **Unclaimed Listings** on Public Provider Pages compiled from publicly available business sources (such as Google Business Profiles / Google Places API, public business websites respecting `robots.txt`, and the Australian Business Register). Automated scraping ingestion crons and unsolicited unclaimed-listing quote outreach emails are currently paused by default while consumer marketplace discovery is paused.
 
-* verify your identity
-
-* upload photos or documents
-
-* request or complete a job
-
-* communicate via in-app messaging
-
-* update your profile
-
-* provide reviews
-
-* interact with our mobile apps 
-
-* use the website (https://helpnearby.com.au) 
-
-* use maps or location services 
-
-* make payments via Stripe or Stripe Connect
-
-* contact customer support
-
-We may also collect information indirectly from:
-
-* employees or admins within your business
-
-* customers submitting reviews
-
-* third-party identity verification providers
-
-* publicly available sources
-
-## Consequences of Not Providing Information
-
-Some Personal Information is mandatory for us to provide our services. If you do not provide required information, we may not be able to:
-
-* create or maintain your Account;
-
-* verify your identity or qualifications (for Service Providers);
-
-* process Bookings or payments;
-
-* communicate with you about Jobs;
-
-* investigate complaints or disputes; or
-
-* comply with our legal obligations
-Where information is optional, we will indicate this at the time of collection. Providing optional information may improve your experience but is not necessary for core Platform functionality.
-
-## Collection from Third Parties
-
-In some cases, we may collect Personal Information about you from:
-
-* Business Account administrators (if you are an Employee User);
-
-* Customers or Service Providers (in reviews, dispute reports, or messages);
-
-* Identity verification service providers;
-
-* Publicly available sources (e.g., business registries, trade licensing authorities).
-
-Where we collect Personal Information from third parties, we will notify you as soon as practicable, unless an exception applies under APP 5.3 (e.g., notification would pose a serious threat to life or health or is required/authorized by law).
-
-## 	Automated and Independent Collection
-We also collect information through our own processes, independent of your 
-direct interaction, including:
-
-* web scraping and automated collection from publicly available online sources;
-
-* third-party data providers and business information aggregators; and
-
-* government and industry registries.
-For more detail, see Sections 3.11 and 19.
-
+* **What public data is displayed:** Public business/trading name, general suburb/address, publicly listed business phone/email/website, summarised service descriptions, and attributed public rating counts (excluding third-party review text). Quote-request forms are hidden on Unclaimed Listings.
+* **How we comply with APP 3 & APP 4:** We filter out non-relevant businesses, discard raw crawled webpage text (`crawl_page_contents`) once structured service facts are extracted, and never use scraped contact details to send unsolicited marketing blasts.
+* **Your rights (Free Claim, Correction, or 7-Day Removal):** If your business appears on an Unclaimed Listing, you may **claim it for free** to edit or control the page, or email [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au) with *"Business Removal Request"* in the subject line to have the listing corrected or **permanently removed within 7 days**. Removed businesses are added to an internal suppression ("do not re-scrape") list so they are not re-published in future refreshes.
 
 ---
 
-# Cross-Platform Disclosure
+# How We Collect Personal Information
 
-Help Nearby is accessible through our website, iOS app, Android app. The type of information collected and how it is processed may vary slightly between platforms due to differences in operating system permissions, security models, and device capabilities.
-For example:
+We collect Personal Information:
 
-* mobile apps may request permission to access your camera or photo library
+* **Directly from you** when you sign up, configure a Business Workspace, verify your ABN, connect Stripe, approve a Quote Link, pay an Invoice Link, submit a review, or contact support;
+* **From your Service Provider or Business Workspace administrator** when a Service Provider adds or imports you as a CRM Client, enquiry, property contact, or Team Member;
+* **From your authorised External AI Client** when a Business Workspace owner uses a connected MCP AI assistant to propose or execute CRM, scheduling, invoicing, or expense actions;
+* **Automatically from your device** when you trigger field GPS actions (`Clock In`, `Clock Out`, `On My Way`) or browse public pages where analytics have not been opted out; and
+* **From third-party verification and public sources**, including Stripe Connect (payout readiness/payment status), the Australian Business Register (ABN status and legal entity name), and public business directories/websites (for curated Unclaimed Listings only).
 
-* the website may rely more heavily on cookies and browser-based analytics
-
-* mobile apps may collect device and technical logs for performance and error reporting
-Regardless of the platform you use, this Privacy Policy applies to all Personal Information collected by Help Nearby.
-
+Where Personal Information is mandatory to provide a feature (such as an ABN for payouts or your full name to sign a Quote Link), failing to provide it means we cannot complete that transaction or onboarding step.
 
 ---
 
-# Why We Collect Your Information
+# Why We Collect & Use Personal Information
 
-We collect your Personal Information for the following purposes:
+We collect, hold, and use Personal Information for the following purposes:
 
-##	To Provide and Improve Our Services
+* **Operating Provider Studio & Public Pages:** Creating and managing Accounts and multi-business workspaces, generating Quote Links and Invoice Links, recording quote approvals (including frozen Provider Terms snapshots) and deposits, scheduling single and recurring jobs, managing team assignments and calendar links, capturing field checklists/timers/job costing/before-and-after photos, generating ATO-formatted tax invoices/adjustment notes/PDF receipts, and compiling financial summaries and Tax & BAS exports.
+* **Transactional Notifications:** Sending quote links, single or batch invoice links, payment receipts, overdue reminders, booking updates, push notifications, and live Twilio *"On My Way"* arrival ETA SMS messages.
+* **Payments, 7-Day Payouts & Fraud Prevention:** Facilitating online card/wallet payments, executing weekly Wednesday payout batches via Stripe Connect, reconciling transfers, investigating chargebacks or payment disputes, and preventing fraud or unauthorised access.
+* **AI Workflow Context & Scoped Execution (Where Enabled by a Business):** Compiling structured Business World Model context, enforcing risk-tier approval queues and Standing Rules, and executing scoped operational MCP tools authorised by the Business Workspace owner.
+* **Platform Security, Analytics & Legal Compliance:** Debugging errors, improving public website usability (subject to opt-out and excluding client links), maintaining append-only security/command audit logs, and complying with Australian tax and regulatory obligations.
 
-* matching customers with service providers
+## Direct Marketing & Spam Act Compliance (5-Business-Day Opt-Out)
 
-* enabling bookings and scheduling
+Help Nearby will only send you Help Nearby marketing emails (such as product updates, new Studio features, or tips) where you have **expressly opted in** (for example, via our unchecked marketing consent checkbox during sign-up or in Account settings) or where otherwise permitted under APP 7 and the *Spam Act 2003* (Cth).
 
-* facilitating payments
+Every marketing email sent by Help Nearby includes:
 
-* managing business accounts
+* clear sender identification (**Help Nearby Pty Ltd**, ABN 97 692 636 963 / ACN 692 636 963, Unit 2201, 10 Atchison Street, St Leonards NSW 2065, Australia); and
+* a functional, free, **no-login HMAC-signed unsubscribe link** (`/unsubscribe`) and RFC 8058 one-click `List-Unsubscribe` email header.
 
-* administering employee schedules
-
-* enabling messaging between parties
-
-* generating receipts and records
-
-##	Verification & Compliance
-
-* identity verification
-
-* trade license and insurance validation
-
-* fraud prevention
-
-* ensuring compliance with Australian law
-
-##	Payments
-
-* processing transactions
-
-* holding funds with partnered payment processors
-
-* releasing payments
-
-* resolving billing disputes
-
-* handling chargebacks
-
-##	Communication
-
-* notifications
-
-* reminders
-
-* updates and service alerts
-
-* customer support
-
-##	Safety & Dispute Resolution
-
-* monitoring messaging for compliance
-
-* investigating complaints
-
-* assessing fraud or misconduct
-
-* enforcing our Terms of Service
-
-##	Direct Marketing
-We may use your Personal Information to send you marketing communications about:
-
-* new features and services;
-
-* updates to the Platform;
-
-* promotions, discounts, or special offers;
-
-* content we believe may interest you based on your use of the Platform.
-
-We will only send you marketing communications where:
-
-* you have consented to receive them during account registration or subsequently; or
-
-* it is otherwise permitted under APP 7 and the Spam Act 2003.
-
-Marketing communications will include:
-
-* clear identification of Help Nearby as the sender;
-
-* a functional "unsubscribe" mechanism in every message; and
-
-* our contact information.
-
-You can opt out at any time by:
-
-* clicking "unsubscribe" in any marketing email;
-
-* adjusting your notification preferences in your Account settings;
-
-* contacting us at contact@helpnearby.com.au; or
-
-* replying "STOP" to marketing SMS messages.
-
-We will process opt-out requests within 7 business days.
-Even if you opt out of marketing, we may still send you:
-
-* transactional messages (booking confirmations, payment receipts);
-
-* service updates (changes to Terms, Privacy Policy);
-
-* account security alerts; and
-
-* responses to your enquiries.
-
-If we collected your Personal Information from a third party (e.g., via a referral 
-or business account admin), we will identify that source in our first marketing 
-communication to you.
-
-## Automated Decision-Making and Profiling
-We may use automated systems and algorithms to:
-
-* match Customers with suitable Service Providers based on location, availability, 
-  ratings, and service type;
-
-* detect potentially fraudulent transactions or suspicious account activity;
-
-* suggest Services or content that may be relevant to you;
-
-* analyse usage patterns to improve Platform performance;
-
-* filter or flag messages that may violate our Terms of Service.
-
-These automated processes involve profiling, which means analysing your Personal Information to evaluate certain aspects of your use of the Platform.
-
-You have the right to:
-
-* request human review of any automated decision that significantly affects you 
-  (such as account suspension or payment blocks);
-
-* challenge the accuracy of automated fraud detection; and
-
-* understand the logic behind matching or recommendation algorithms.
-
-To request human review or more information about automated decision-making, contact us at contact@helpnearby.com.au.
-
-##	Pre-population and Verification
-
-For information collected from public sources, we use it to:
-
-* create preliminary business profiles to improve Platform coverage;
-
-* allow service providers to claim and verify their existing businesses;
-
-* pre-fill registration forms to reduce friction for service providers joining;
-
-* verify information provided by service providers during onboarding;  
-
-* detect fraudulent or duplicate listings;
-
-* maintain data quality and accuracy across the Platform.
-
-We do not use scraped information to contact businesses for marketing purposes unless they subsequently register on the Platform and consent to marketing communications.
-
+You can opt out at any time by clicking the unsubscribe link in any marketing email, using your email client's one-click unsubscribe button, toggling marketing preferences in Account settings, or emailing [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au). **All unsubscribe requests are actioned immediately (and always within 5 business days).** Opting out of marketing does not stop essential transactional emails (such as security codes, payment receipts, or material policy notices).
 
 ---
 
-# When We Disclose Personal Information
+# Automated Decision-Making & AI Transparency
 
-We may disclose your Personal Information to:
+In compliance with **Australian Privacy Principles 1.7–1.9** (*Privacy Act 1988* (Cth), effective 10 December 2026), this section sets out how Help Nearby uses computer programs, rules engines, and artificial intelligence involving Personal Information in ways that may affect individuals' rights or interests.
 
-* Supabase (data storage, authentication, file storage)
+## Kinds of Personal Information Used by Automated Programs
 
-* Vercel (hosting-related data and logs)
+Depending on the workflow, our automated programs process:
 
-* Stripe / Stripe Connect (payments, payouts)
+* Service Provider business details, ABN/GST settings, optional contractor licence numbers, service catalogue prices, brand voice rules, and Standing Rule thresholds;
+* Customer names, contact details, property addresses, enquiry intake details, quote expiry timestamps, and invoice due dates/balances;
+* payment authorisation, failure counts, and Stripe verification flags; and
+* publicly available business website excerpts and Google Place metadata (for Unclaimed Listings only).
 
-* MapBox (address services)
+## Decisions Made Solely by Computer Programs
 
-* identity verification providers
+The following operational actions occur automatically based on deterministic software rules when their conditions are met:
 
-* insurance validation services
+* **Quote Link Expiration:** Automatically transitioning unapproved Quote Links to `expired` once their stated expiry timestamp passes, preventing late acceptance at outdated prices.
+* **Standing-Rule Auto-Execution (Opt-In Only):** Where a Business Workspace owner has explicitly enabled a **Standing Rule** (for example, auto-drafting quotes or sending polite overdue invoice reminders below a specified AUD dollar limit), our command governance engine automatically executes matching untainted commands within those owner-set limits and logs a reversible audit entry.
+* **Recurring Schedule & Card Failure Safeguards:** Automatically pausing a recurring job payment series after **3 consecutive failed card authorisation attempts** to prevent repeated dishonour fees, and blocking payouts automatically until `stripe_payouts_enabled` is confirmed by Stripe.
+* **Account Deletion Pre-Checks:** Automatically blocking self-service Account deletion while active/disputed bookings, active jobs, unpaid issued invoices, or pending/processing payouts exist, and automatically suppressing secondary trading-name profiles upon completed owner Account deletion.
+* **Legacy Booking Timers (Where Applicable):** Auto-expiring unaccepted legacy booking requests after 24 hours (releasing any card hold) and auto-completing undisputed legacy bookings 3 days after completion confirmation is requested.
 
-* analytics providers (e.g., Google Analytics)
+## Decisions Substantially and Directly Assisted by Computer Programs (With Human Oversight)
 
-* business admins (for employees)
+* **External AI Assistant Integrations (Remote MCP):** When a Service Provider connects an External AI Client (such as Claude or ChatGPT) via `/api/mcp`:
+  * **Deterministic Quote & Compliance Checks:** Our platform compiles business and client context to calculate deterministic quote totals, GST splits, ATO \$1,000 buyer-ABN checks, and non-blocking residential building/liability compliance warnings.
+  * **Approval-Queued Proposals:** Proposal tools (drafting/sending quotes, converting enquiries, drafting variations/invoices, rescheduling visits, recording offline payments, sending overdue reminders, proposing governed rules, and bulk imports) queue in **Activity & Approvals** for human owner confirmation by default (unless covered by an explicit untainted Standing Rule).
+  * **Owner-Scoped Direct Operational Tools:** Where a Business Workspace owner grants write scopes (`write:clients`, `write:jobs`, `write:invoices`, `write:business`, `write:rules`) to their External AI Client, designated operational MCP tools (such as creating/updating CRM clients, enquiries, jobs, recurring series, team assignments, calendar pushes, expenses, service templates, public profile settings, or sending single/batch invoices and receipts) execute directly under the Business Workspace owner's delegated session and scope permissions, subject to human oversight within the External AI Client and Workspace audit history.
+* **Public Business Profile Enrichment (When Enabled):** For curated Unclaimed Listings, Google Gemini models (`generativelanguage.googleapis.com`) have been used to summarise publicly crawled business service information with source citations, subject to quality-gate validation and administrative takedown controls (automated ingestion crons are currently paused by default).
+* **Service & Context Matching:** Lexical matching and local vector embeddings (`gte-small`) may be used to match relevant services and context slices within Provider Studio and public profiles.
 
-* customers when required for a job
+## Requesting Human Review or Explanation
 
-* service providers when required for a job 
-
-We may also disclose information:
-
-* with your consent
-
-* where required or authorised by law
-
-* to protect safety or prevent illegal activity
-
-##	Third-Party Accountability
-
-For disclosures to service providers within Australia (such as local identity verification providers), we take reasonable steps to ensure they:
-
-* handle your Personal Information consistently with the APPs;
-
-* use your information only for the specific purpose disclosed;
-
-* maintain appropriate security safeguards; and
-
-* comply with their own privacy obligations.
-
-We remain responsible for Personal Information we disclose to Australian third parties under our control or direction.
-
-For overseas disclosures, see Section 9.
-
-##	Third-Party Privacy Policies
-Our service providers have their own privacy policies:
-
-* Stripe: https://stripe.com/privacy
-
-* Supabase: https://supabase.com/privacy
-
-* Vercel: https://vercel.com/legal/privacy-policy
-
-* Google Analytics: https://policies.google.com/privacy
-
-* MapBox: https://www.mapbox.com/legal/privacy
-
-We encourage you to review these policies to understand how they handle your information.
-
-## Data Processor Agreements
-Where we engage service providers to process Personal Information on our behalf, 
-we require them to:
-
-* process data only on our documented instructions;
-
-* implement appropriate security measures;
-
-* notify us of any data breaches;
-
-* delete or return data when services conclude; and
-
-* cooperate with regulatory investigations.
-
+You may contact [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au) at any time to request further information about how an automated workflow operated on your Account or to request **human review** of any automated restriction, hold, or decision affecting you.
 
 ---
 
-# Overseas Transfers
+# When We Disclose Personal Information & Overseas Transfers
 
-Some of our service providers and data processors are located overseas or store data in overseas data centres, including:
+## Disclosures Needed to Operate the Platform
 
-* Supabase (United States - AWS regions) - database and authentication
+We disclose Personal Information only as reasonably necessary for the purposes set out in this Policy, including:
 
-* Vercel (United States and other regions) - web hosting
+* between a **Service Provider** (and authorised Team Members) and their **Customer** in connection with an Enquiry, Quote, Job, or Invoice;
+* to **tokenised link recipients**: please note that Quote Links (`/e/<token>`) and Invoice Links (`/i/<token>`) are bearer-style URLs designed for zero-login convenience, meaning anyone with whom you or your Service Provider share that unique URL can view the quote/invoice summary, client display name, property address, optional provider licence number, and downloadable PDF receipt URL;
+* to our infrastructure, payment, communications, mapping, and analytics **sub-processors** listed below;
+* to **External AI Clients** (such as Anthropic Claude or OpenAI ChatGPT) **only where** a Service Provider explicitly authorises that AI client via OAuth 2.1 or an MCP connection key for their Business Workspace; and
+* where required or authorised by Australian law, court order, or to prevent a serious threat to life, health, or safety.
 
-* Stripe/Stripe Connect (United States, Ireland) - payment processing
+## Overseas Disclosures & Third-Party Processors (APP 8)
 
-* Google Analytics (United States) - analytics
+To deliver a reliable cloud platform, we use reputable technology providers—several of which process or store data in overseas jurisdictions (primarily the **United States**, **Ireland/European Union**, and global CDN regions):
 
-* MapBox (United States/EU - AWS regions) - address autocomplete
+* **Supabase Inc.** (United States / AWS cloud regions) — Postgres database hosting, authentication, file storage buckets, and edge runtime embeddings; [https://supabase.com/privacy](https://supabase.com/privacy)
+* **Vercel Inc.** (United States & global edge network) — web application hosting, serverless execution, and Vercel Analytics (disabled on zero-tracking client links and when opted out); [https://vercel.com/legal/privacy-policy](https://vercel.com/legal/privacy-policy)
+* **Stripe Payments Australia Pty Ltd & Stripe Inc.** (Australia, United States, Ireland) — online card/wallet payments, Stripe Connect KYC, weekly payouts, and BECS bank debits; [https://stripe.com/au/privacy](https://stripe.com/au/privacy)
+* **Resend Inc.** (United States) — transactional and opt-in marketing email delivery; [https://resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy)
+* **Twilio Inc.** (United States) — transactional *"On My Way"* arrival ETA SMS delivery; [https://www.twilio.com/en-us/legal/privacy](https://www.twilio.com/en-us/legal/privacy)
+* **Mapbox Inc.** (United States / EU) — address geocoding, static map rendering, and driving ETA calculations; [https://www.mapbox.com/legal/privacy](https://www.mapbox.com/legal/privacy)
+* **LocationIQ (Unwired Labs)** (United States — `us1.locationiq.com`) — Australian address autocomplete; [https://locationiq.com/privacy](https://locationiq.com/privacy)
+* **PostHog Inc.** (United States — `us.i.posthog.com`) — public-page product analytics and input-masked session replay (completely blocked on `/e/*`, `/i/*`, `/b/*`, `/jobs/t/*`, and `/quote-requests/t/*`, with an opt-out banner on public pages); [https://posthog.com/privacy](https://posthog.com/privacy)
+* **Google LLC** (United States & global) — Google OAuth sign-in, Google Tag Manager on public pages (blocked on client links and when opted out), Google Places API, and Google Gemini API (used only on publicly sourced Unclaimed Listing text); [https://policies.google.com/privacy](https://policies.google.com/privacy)
+* **Apple Inc.** (United States & global) — Sign in with Apple on our iOS App; [https://www.apple.com/au/legal/privacy/](https://www.apple.com/au/legal/privacy/)
+* **Expo (650 Industries Inc.)** (United States — `exp.host`) — mobile push notification routing; [https://expo.dev/privacy](https://expo.dev/privacy)
+* **Australian Business Register (ABR)** (Australia — `abr.business.gov.au`) — Australian government ABN verification (domestic disclosure).
 
-When we disclose Personal Information to overseas recipients, we take reasonable steps to ensure they handle your information in a manner consistent with the Australian Privacy Principles. These steps include:
+**How we protect overseas disclosures:** Under APP 8.1, we take reasonable steps to ensure our overseas sub-processors handle Personal Information consistently with the APPs—including executing data processing terms, requiring TLS encryption in transit and AES-256 encryption at rest, scoping data to the minimum needed, and selecting vendors subject to robust binding frameworks (such as EU Standard Contractual Clauses, GDPR adequacy, or the EU-US Data Privacy Framework).
 
-* only engaging reputable service providers with strong privacy commitments;
-
-* requiring contractual commitments to protect your personal information;
-
-* reviewing their security and privacy practices;
-
-* monitoring for data breaches and security incidents; and
-
-* ensuring they are subject to privacy laws or binding schemes substantially 
-
-* similar to the APPs (e.g., GDPR adequacy decisions in Europe, EU Standard Clauses (SCCs), or the EU-US Data Privacy Framework (DPF) where applicable).
-
-However, we cannot guarantee that overseas recipients will not breach the APPs. If we disclose your Personal Information to an overseas recipient under APP 8. Where we rely on an individual's consent for an overseas disclosure under 
-APP 8.2(b), we acknowledge that such consent means we are not required to take reasonable steps under APP 8.1, but we nevertheless seek to engage 
-only overseas recipients with robust privacy protections as described above. Where we rely on reasonable belief under APP 8.2(a) that the overseas 
-recipient is subject to substantially similar protections, our accountability obligations under the Privacy Act continue to apply.
-
-By using the Platform, you consent to the disclosure of your Personal Information to the overseas recipients identified in this section for the purposes described in Section 7.
-Your consent is voluntary. If you do not consent to overseas disclosure, you will not be able to use the Platform as it relies on these third-party services for core functionality.
+**User-Connected External AI Clients & Calendars:** Where a Business Workspace owner chooses to connect an External AI Client (e.g., Anthropic, OpenAI) via MCP/OAuth or links an external calendar (Google, Apple, Outlook), data transmitted to that external service is disclosed at the Business Workspace owner's explicit direction and governed by that external provider's terms and overseas data practices.
 
 ---
 
-# Security of Personal Information
-We take the security of your Personal Information seriously and implement reasonable technical, physical, and administrative measures to protect it from:
+# Security & Data Breach Notification
 
-* misuse, interference, and loss;
+## Technical and Organisational Safeguards
 
-* unauthorized access, modification, or disclosure.
+We implement technical, administrative, and access controls to protect Personal Information from misuse, interference, loss, and unauthorised access, modification, or disclosure (APP 11.1), including:
 
-Our security measures include:
+* TLS 1.2+ encryption for all data in transit and AES-256 encryption at rest;
+* Postgres Row-Level Security (RLS), tenant-isolated business schemas, HMAC-signed session cookies and unsubscribe tokens, and SHA-256 hashed public quote/invoice and MCP tokens;
+* least-privilege role-based access (`owner`, `manager`, `dispatcher`, `worker`, `accountant`) and append-only command audit logs; and
+* SSRF protections and constant-time service-role authentication on internal backend functions.
 
-**Technical Controls:**
+## Notifiable Data Breaches (NDB Scheme)
 
-* End-to-end encryption for data in transit (TLS 1.2+)
-
-* Encryption at rest for sensitive data stored in databases (AES-256)
-
-* Secure credential storage using industry-standard hashing (bcrypt/Argon2)
-
-* Regular security patching and updates
-
-* Firewall and intrusion detection systems
-
-**Access Controls:**
-
-* Role-based access controls limiting employee access to Personal Information
-
-* Principle of least privilege (employees only access data necessary for their role)
-
-* Regular access reviews and audit logs
-
-* Background checks for employees with access to Personal Information
-
-**Operational Measures:**
-
-* Security incident response procedures
-
-* Regular backups with encrypted storage
-
-* Vendor security assessments for third-party service providers
-
-* Employee privacy and security training
-
-However, no system is completely secure. While we strive to protect your Personal Information, we cannot guarantee absolute security. You are responsible for:
-
-* maintaining the confidentiality of your account password;
-
-* using strong, unique passwords;
-
-* protecting your devices from unauthorized access;
-
-* promptly notifying us of any suspected unauthorized access.
-
+Under Part IIIC of the *Privacy Act 1988* (Cth), if we suspect an eligible data breach has occurred, we will promptly contain the incident, complete a reasonable and expeditious assessment within **30 days**, and—where the breach is likely to result in serious harm to any individual—notify affected individuals and the **OAIC** with clear details of the breach, the kinds of information involved, our remedial actions, and recommended protective steps.
 
 ---
 
-# Data Breach Notification (NDB Scheme)
+# Data Retention & De-identification
 
-We comply with the requirements of the Notifiable Data Breaches (NDB) scheme under the Privacy Act 1988 (Cth).
-If a data breach occurs that is likely to result in serious harm to affected individuals, we will:
+We retain Personal Information only for as long as reasonably necessary for the purposes described in this Policy or as required by Australian law (APP 11.2), after which we securely delete or de-identify it:
 
-* promptly investigate the incident
-
-* take all reasonable steps to contain the breach
-
-* If a data breach occurs that is likely to result in serious harm to affected individuals, we will:
-
-* promptly investigate the incident and, if an eligible data breach is identified, 
-  notify the OAIC within 30 days;
-
-* take all reasonable steps to contain the breach;
-
-* notify affected individuals as required under the Privacy Act 1988 (Cth).
-
-Notifications will include:
-
-* the nature of the breach;
-
-* the information involved;
-
-* steps you should take to protect yourself; and
-
-* the actions we have taken to minimise harm.
-
+* **Invoices, Adjustment Notes, Receipts, Payouts, Job Records & Expenses:** **7 years** from transaction or financial year end to satisfy Australian Taxation Office (ATO) and *Corporations Act 2001* (Cth) financial record-keeping obligations (including supporting job photos and quote approval snapshots).
+* **Profile Claim Proof Uploads (`claim-documents`):** Deleted within **90 days** after claim verification or rejection is finalised (unless required for an active legal dispute).
+* **Account & CRM Workspace Profiles:** Retained for the life of the active Account/Business Workspace, and deleted or de-identified within **90 days** of Account deletion (except records subject to the 7-year statutory tax/financial retention period above).
+* **Security, Audit & Technical Logs:** Up to **2 years** for security monitoring, audit integrity, and fraud prevention.
+* **Marketing Consent & Unsubscribe Suppression Logs:** Retained as needed to prove historical consent and permanently honour opt-out and do-not-rescrape requests.
+* **Disaster Recovery Backups:** Encrypted database backups automatically roll off within **90 days**.
 
 ---
 
-# Data Retention
-We retain Personal Information only for as long as necessary to fulfill the 
-purposes for which it was collected, or as required by law.
+# Children & Minors
 
-**Retention periods:**
-
-* Transaction and booking records: 7 years after completion (Australian Taxation 
-  Office requirements)
-
-* Payment information: 7 years after transaction (financial record-keeping)
-
-* Identity verification documents: 7 years from the date of collection, or 
-  earlier once verification is complete and no legal obligation to retain 
-  applies. Where retention is required by the AML/CTF Act 2006, we retain 
-  records for 7 years from when the relevant transaction or customer due 
-  diligence record was made
-
-* Chat and message data: 7 years after conversation (potential dispute resolution 
-  and legal proceedings)
-
-* Photos attached to jobs/receipts: 7 years after job completion (evidence for 
-  disputes, warranty claims, and tax compliance)
-
-* Reviews and ratings: duration of account + 2 years (reputation system integrity)
-
-* Account profile information: duration of account + 2 years (to prevent immediate 
-  re-registration after suspension)
-
-* Technical logs and analytics: 2 years (security monitoring and improvement)
-
-* Marketing opt-out records: indefinitely (to honour your preferences)
-
-After account closure or deletion:
-
-* We will delete or de-identify your Personal Information in accordance with the 
-  above timeframes;
-
-* Some information may be retained in aggregated or de-identified form for 
-  statistical analysis;
-
-* Information required for ongoing legal obligations or proceedings will be 
-  retained until those obligations cease; and
-
-* Backup copies may persist for up to 90 days in our disaster recovery systems.
-
-You can request information about the retention status of your specific data by 
-contacting us at contact@helpnearby.com.au.
-
-## De-identification and Anonymization
-
-When we no longer need to retain Personal Information in an identifiable form, we may de-identify or anonymize it.
-De-identification means removing or altering information so that it is no longer reasonably identifiable to you. This may include:
-
-* removing direct identifiers (names, addresses, email addresses);
-
-* aggregating data with other users' information;
-
-* replacing identifiers with pseudonyms or codes;
-
-* using statistical techniques to prevent re-identification.
-
-Once information is de-identified in accordance with OAIC guidelines, it is no longer considered Personal Information and is not subject to the Australian Privacy Principles. We may retain and use de-identified information indefinitely for:
-
-* analytics and research;
-
-* improving our services;
-
-* reporting and benchmarking; and
-
-* developing new features.
-
-If you have concerns about our de-identification practices, contact us at 
-contact@helpnearby.com.au.
-
+The Platform is intended strictly for individuals aged **18 years and older**. We do not knowingly collect Personal Information from anyone under 18. If a parent or guardian believes a child under 18 has provided Personal Information to us, please email [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au) and we will promptly delete it.
 
 ---
 
-# Children / Minors
+# Accessing, Correcting & Deleting Your Personal Information
 
-Our Platform is not intended for, and may not be used by, individuals under 18 years of age.
+## Access (APP 12) & Correction (APP 13)
 
-We do not knowingly collect Personal Information from anyone under 18. If you are under 18, you must not:
+You have the right to request access to the Personal Information we hold about you and to request correction of any inaccurate, out-of-date, incomplete, irrelevant, or misleading information:
 
-* create an Account;
+* **Self-service:** Account holders can view and update their profile, business details, marketing preferences, and accounting/context exports directly in Account or Provider Studio settings.
+* **Written requests:** Email [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au) with *"Privacy Access Request"* or *"Privacy Correction Request"* in the subject line. We may verify your identity before releasing records.
+* **Timeframe & cost:** We respond within **30 days** at **no charge** for making a request or correcting information. If we lawfully refuse access or correction under APP 12.3 or APP 13, we will give you written reasons, offer to attach a statement of disputed accuracy under APP 13.4 where applicable, and explain how to complain to the OAIC.
 
-* provide any Personal Information to us;
+## Account Deletion
 
-* use the Platform to request or provide Services.
-
-If we become aware that we have collected Personal Information from a person under 18, we will:
-
-* take steps to delete that information as soon as reasonably practicable;
-
-* terminate the associated Account; and
-
-* notify the individual (or parent/guardian, if contact details are available).
-
-Parents and guardians: If you believe your child has provided Personal Information to us, please contact us immediately at contact@helpnearby.com.au so we can delete it.
-
-Note: Service Providers must be at least 18 to comply with our Terms of Service and applicable business licensing requirements.
+Registered Users may delete their Account via **Profile / Account Settings -> Delete Account** (on web or mobile) or by emailing [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au). Self-service deletion is paused only while any owned workspace or Customer Account has **active, held, or disputed bookings**, **active or in-progress jobs**, **unpaid issued invoices**, or **pending/processing weekly payouts**. Upon deletion, your login is removed, any secondary trading-name profiles under your ownership are automatically suppressed, and Personal Information is deleted or de-identified in accordance with the *"Data Retention & De-identification"* schedule above.
 
 ---
 
-# Links to Third-Party Sites
+# Updates to This Privacy Policy
 
-The Platform may contain links to external websites or services operated by third parties. We are not responsible for the privacy practices, security, or content of those external sites.
-
-When you leave our Platform, we recommend you:
-
-* review the privacy policy of the website you are visiting;
-
-* be cautious about what personal information you share; and
-
-* understand that your interactions with third-party sites are governed by 
-  their terms, not ours.
-
-Our Privacy Policy applies only to information collected by Help Nearby through the Platform.
+We may update this Privacy Policy to reflect changes in our Platform, sub-processors, or Australian privacy law. For material changes (such as new collection purposes, new categories of Personal Information, or new overseas disclosures), we will update the *"Last updated"* date above and provide Account holders with at least **30 days' advance notice** via email and/or prominent in-app notice (unless an immediate update is required by law or urgent security needs). Prior versions remain viewable in our public `/legal/privacy-policy` version timeline.
 
 ---
 
-# Access & Correction
-## Right to Access
-Under APP 12, you have the right to request access to the Personal Information we hold about you. To request access:
+# Privacy Enquiries & Complaints
 
-* email contact@helpnearby.com.au with "Access Request" in the subject line;
+If you have any questions about this Privacy Policy, wish to exercise your APP rights, or believe we have breached the Australian Privacy Principles, please contact our Privacy Officer:
 
-* provide proof of identity (we may request ID to verify your identity); and  
+**Privacy Officer — Help Nearby Pty Ltd** \
+Unit 2201, 10 Atchison Street \
+St Leonards NSW 2065, Australia \
+Email: [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au)
 
-* specify what information you wish to access (if known).
+**How we handle complaints:**
 
-We will respond to your request within 30 days (or notify you if we need more time).
+1. We will acknowledge receipt of your written privacy complaint within **7 business days**.
+2. We will investigate the matter and provide a written decision (including reasons and any remedial steps) within **30 days** (or notify you if a complex investigation reasonably requires additional time).
+3. There is **no fee** for lodging or investigating a privacy complaint.
 
-## Form of Access
-We will provide access in the form requested by you (e.g., PDF, electronic copy, viewing online) unless it is unreasonable or impracticable to do so.
+**External Escalation to the OAIC:** If you are dissatisfied with our response, or do not receive a response within 30 days, you may lodge a complaint with the **Office of the Australian Information Commissioner (OAIC)**:
 
-## Charges
-We do not charge for:
+* **Website:** [https://www.oaic.gov.au/privacy/privacy-complaints](https://www.oaic.gov.au/privacy/privacy-complaints)
+* **Phone:** 1300 363 992
+* **Email:** [enquiries@oaic.gov.au](mailto:enquiries@oaic.gov.au)
 
-* making an access request;
-
-* providing access to your information; or
-
-* simple corrections.
-
-However, we may charge a reasonable fee if:
-
-* your request is complex or requires significant resources (e.g., retrieving 
-  archived data);
-
-* you request multiple copies or specific formats that require conversion.
-
-We will notify you of any charges before proceeding and provide a cost estimate.
-
-## When We May Deny or Limit Access
-Under APP 12.3, we may refuse or restrict access where:
-
-* providing access would pose a serious threat to life, health, or public safety;
-
-* providing access would unreasonably impact the privacy of others;
-
-* the request is frivolous or vexatious;
-
-* access would reveal our commercially sensitive decision-making processes;
-
-* providing access would be unlawful (e.g., subject to legal privilege or regulatory prohibition);
-
-* denying access is required or authorized by law; or
-
-* legal proceedings between you and Help Nearby are underway or anticipated, and 
-  the information would not be discoverable in those proceedings.
-
-If we deny or restrict access, we will provide written reasons (unless providing reasons would be unlawful or unreasonable) and inform you of your right to complain to the OAIC.
-
-## Right to Correction
-You have the right to request correction of Personal Information we hold if you believe it is inaccurate, out-of-date, incomplete, irrelevant, or misleading.
-
-To request correction:
-
-* update your profile directly through your Account settings (where possible); or
-
-* email contact@helpnearby.com.au specifying the information and the correction 
-  requested.
-
-We will respond within 30 days. If we correct your information, we will also take reasonable steps to notify any third parties to whom we have disclosed the incorrect information (unless impracticable).
-
-## If We Refuse Correction
-If we refuse to correct your information, we will:
-
-* provide written reasons for the refusal;
-
-* inform you of your right to request that we associate a statement with your 
-  information noting that you believe it is inaccurate (APP 13.2);  
-
-* inform you of your right to complain to the OAIC.
-
-If you request, we will attach your statement to your information so it is apparent 
-to anyone who accesses it.
+*(Note: Statutory civil claims for serious invasions of privacy under Schedule 2 to the Privacy Act are pursued through the courts rather than the OAIC.)*
 
 ---
 
-# Deleting Your Data
-
-You may request deletion of your account and certain data. Some records must be retained for legal, financial, or compliance reasons (e.g., transaction records, receipts).
-
-## For Service Providers Who Have Not Registered
-If your business information appears on the Platform but you have not created an Account, you may request removal by:
-
-* emailing contact@helpnearby.com.au with "Business Removal Request" in the subject
-
-* providing your business name, address, and proof of ownership/authority
-
-* specifying what information you wish to have removed
-
-We will process removal requests within 7 business days and confirm completion.
-Note: If your information is publicly available and we believe it is reasonably necessary for our Platform functionality, we may retain limited business information (business name, general location, service type) in a de-identified or aggregated form. However, we will remove all identifying contact details upon request.
-
-## Re-scraping Prevention
-Once you request removal, we will:
-
-* flag your business to prevent future re-collection during scraping activities;
-
-* maintain a "do not scrape" list; and
-
-* respect your removal request unless you subsequently register voluntarily.
-
-
----
-
-# Policy Updates
-
-We may update this Privacy Policy from time to time to reflect:
-
-* changes to our practices;
-
-* changes in applicable laws;
-
-* new features or services; or
-
-* feedback from users or regulators.
-
-## Notification of Changes
-When we make material changes, we will:
-
-* update the "Last updated" date at the top of this Policy;
-
-* notify you by email to the address associated with your Account;
-
-* display a prominent notice on the Platform; and/or
-
-* require you to review and accept the updated Policy before continuing to use 
-  the Platform.
-
-Material changes include:
-
-* new purposes for collecting or using Personal Information;
-
-* new categories of Personal Information collected;
-
-* new third parties to whom we disclose Personal Information;
-
-* changes to overseas data transfer arrangements; or
-
-* changes that reduce your rights or increase our data processing activities.
-
-## Notice Period
-We will provide at least 30 days' notice before material changes take effect, 
-unless:
-
-* immediate changes are required by law; or
-
-* changes are necessary to address security or fraud concerns.
-
-## Your Consent
-Your continued use of the Platform after the effective date of changes constitutes 
-acceptance of the updated Privacy Policy.
-
-If you do not agree to the changes, you must:
-
-* stop using the Platform before the changes take effect; and
-
-* contact us to close your Account and request deletion of your Personal Information 
-  (subject to retention requirements in Section 12).
-
-## Version History
-We maintain previous versions of this Privacy Policy for your reference. To view prior versions, contact us at contact@helpnearby.com.au.
-
-
----
-
-# Complaints & Enquiries
-
-## General Enquiries
-If you have questions about this Privacy Policy or how we handle your Personal Information, contact us at:
-
-Email: contact@helpnearby.com.au
-
-Mail: 
-
-Privacy Officer, Help Nearby Pty Ltd
-
-Unit 2201, 10 Atchison Street
-
-St Leonards NSW 2065, Australia
-
-## Privacy Complaints
-If you believe we have breached the Australian Privacy Principles or this Privacy Policy, you may lodge a formal complaint.
-
-To make a complaint:
-
-1.	Submit your complaint in writing (email or letter) to the contact details above
-
-2.	Include your name, contact details, and a description of the alleged breach
-
-3.	Provide any supporting information or evidence
-
-## Complaint Handling Process
-We will:
-
-* acknowledge receipt of your complaint within 7 business days;
-
-* investigate the matter and respond within 30 days (or notify you if more time 
-  is needed);
-
-* provide you with our decision in writing, including reasons and any remedial 
-  action we will take;
-
-* keep records of your complaint and our response.
-
-## External Dispute Resolution
-If you are not satisfied with our response, or if we have not responded within 30 days, you may contact:
-Office of the Australian Information Commissioner (OAIC)
-Phone: 1300 363 992
-Email: enquiries@oaic.gov.au
-Website: https://www.oaic.gov.au/
-Online complaint form: https://www.oaic.gov.au/privacy/privacy-complaints
-
-The OAIC can investigate your complaint and make determinations under the Privacy Act 1988.
-
-## No Cost
-We do not charge for lodging or investigating privacy complaints.
-
----
-
-# Unclaimed Business Listings and Public Data
-
-## Source of Business Information
-Help Nearby may collect business information about service providers from publicly 
-available sources (including online directories, search engines, government registries, 
-and social media) to create a comprehensive directory of services.
-
-## Pre-populated Profiles
-If your business appears on the Platform but you have not created an Account 
-("Unclaimed Listing"):
-
-* the information displayed is sourced from public records and may not be complete 
-  or current;
-
-* we take reasonable steps to ensure accuracy, but cannot guarantee it;
-
-* you may register to claim your listing and update/correct the information; or
-
-* you may request removal by contacting us at contact@helpnearby.com.au.
-
-## No Endorsement
-The presence of an Unclaimed Listing does not constitute:
-
-* endorsement or verification by Help Nearby;
-
-* a contractual relationship between the business and Help Nearby; or
-
-* confirmation that the business is currently trading, licensed, or insured.
-
-## Claiming Your Business
-To claim an Unclaimed Listing:
-
-* register as a Service Provider following the process in Section 4 of the Terms of Service;
-
-* verify your identity and authority to represent the business;
-
-* review and update the pre-populated information; and
-
-* complete the onboarding process, including accepting these Terms.
-
-Once claimed, you are responsible for maintaining accurate and current information on your profile.
-
-## Liability for Unclaimed Listings
-For Unclaimed Listings, Help Nearby:
-
-* does not process bookings or payments;
-
-* is not liable for inaccurate, outdated, or misleading information;
-
-* may display information with a notice that it is "Unclaimed";
-
-* may remove listings if we receive complaints or believe information is inaccurate.
-
-Customers acknowledge that Unclaimed Listings have not been verified and should independently verify business details before engaging services.
-
-## Removal Requests
-Business owners may request removal of Unclaimed Listings by providing:
-
-* proof of ownership or authority;
-
-* specific information to be removed; and
-
-* a valid business reason (if removal would impact Platform users).
-
-We will process removal requests in accordance with our Privacy Policy and 
-applicable law.
-
----
 *End of Privacy Policy*
