@@ -2,645 +2,414 @@
 title: Terms of Service
 ---
 
-
 # Agreement to Terms
 
-**Last updated**: 15 Mar 2026 \
-**Company**: Help Nearby Pty Ltd \
-**Address**: Unit 2201, 10 Atchison Street, St Leonards NSW 2065 \
-**Email**: [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au) 
+**Last updated:** 07 Dec 2026 \
+**Company:** Help Nearby Pty Ltd (ACN 692 636 963 / ABN 97 692 636 963) \
+**Address:** Unit 2201, 10 Atchison Street, St Leonards NSW 2065, Australia \
+**Email:** [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au)
 
-These Terms of Service (“Terms”) form a legally binding agreement between you (“you”, “User”) and Help Nearby Pty Ltd (ACN 692 636 963) of 10 Atchison Street, St Leonards NSW 2065, Australia (“Help Nearby”, “we”, “us”, “our”). These Terms of Service also constitute the End User Licence Agreement (EULA) for our mobile applications. They govern your access to and use of: 
+These Terms of Service ("Terms") form a legally binding agreement between you ("you", "User") and Help Nearby Pty Ltd (ACN 692 636 963 / ABN 97 692 636 963) of Unit 2201, 10 Atchison Street, St Leonards NSW 2065, Australia ("Help Nearby", "we", "us", "our"). These Terms also constitute the End User Licence Agreement (EULA) for our web and mobile applications. They govern your access to and use of:
 
-* our website located at [https://www.helpnearby.com.au/](https://www.helpnearby.com.au/) (the **Website**),
+* our website located at [https://www.helpnearby.com.au/](https://www.helpnearby.com.au/) (the **Website**);
+* **Provider Studio** (our client relationship management (CRM), enquiry intake, multi-option quoting, scheduling, recurring job series, calendar sync, field checklists, job timers, job costing, verification photos, expense tracking, tax/BAS reporting, data import, and single/batch invoicing software for service businesses);
+* our **Quote Links** and **Invoice Links** (unique browser links shared by Service Providers with their clients to review quotes, accept provider terms, approve variations, pay deposits, settle tax invoices, or view credit notes/adjustment notes and receipts);
+* our **Public Provider Pages** (shareable business profile pages at `/@handle` and `/providers/...`, as well as curated Unclaimed Listings);
+* our **AI Assistant Integrations** (including OAuth 2.1 and Model Context Protocol (MCP) connections, Business World Model context, scoped operational tools, and Activity & Approvals workflows);
+* our iOS, Android, and progressive web applications (the **App**); and
+* all associated software, APIs, tools, and content (together, the **Platform** or **Service**).
 
-* our mobile applications (the **App**), and
-
-* all associated services, tools, features and content (together, the **Platform** or **Service**).
-
-By creating an account, accessing, or using any part of the Platform, you:
+By creating an Account, creating or joining a Business Workspace, claiming a Public Provider Page, approving a Quote Link, paying an Invoice Link, connecting an External AI Client, or otherwise accessing or using any part of the Platform, you:
 
 * acknowledge that you have read and understood these Terms;
-
 * agree to be bound by them; and
-
-* consent to our **Privacy Policy**, which is incorporated by reference.
+* acknowledge that we handle personal information in accordance with our **Privacy Policy**.
 
 If you do not agree to these Terms, you must not access or use the Platform.
 
-We may update these Terms from time to time. If we make material changes, we will take reasonable steps to notify you (for example, by email, in‑app notice, or updating the “Last updated” date above) within 30 days. Your continued use of the Platform after the new Terms take effect constitutes your acceptance of them. 
+We may update these Terms from time to time. Where we make material changes that adversely affect your rights or obligations, we will provide Account holders with at least **30 days' prior written notice** (by email and/or prominent in-app notice) before the changes take effect, except where immediate changes are required by law, payment network rules, or urgent security or fraud prevention. If you do not agree to the updated Terms, you may close your Account before they take effect without penalty. Your continued use of the Platform after the effective date constitutes your acceptance of the updated Terms.
 
-These Terms apply in addition to any other policies we publish on the Platform, including our Privacy Policy, Cancellation & Refund Policy, Acceptable Use Policy (set out in sections 11 and 12), and any Service Provider‑specific terms. In the event of inconsistency, these Terms prevail to the extent of the inconsistency, however for personal information handling, Privacy Policy prevails. 
+These Terms apply alongside our **Privacy Policy** and **Cancellation & Refund Policy**. In the event of any inconsistency, these Terms prevail to the extent of the inconsistency, except in relation to the handling of Personal Information where our Privacy Policy prevails.
 
 ---
 
 # Definitions
 
-In these Terms, the following capitalised words have the meanings set out below.
+In these Terms, the following capitalised words have the meanings set out below:
 
-* **Account** means a registered user account on the Platform.
-
-* **Business Account** means an Account held by a company, partnership, or other organisation that can onboard one or more Employee Users. Business Account features may not be available to all Users and may be introduced or expanded over time.
-
-* **Change Order** means a variation to a Booking (for example, additional work, materials, or time) agreed between a Customer and a Service Provider via the Platform.
-
-* **Consumer** means a Customer who acquires Services for personal, domestic, or household use or consumption (within the meaning of the Australian Consumer Law).
-
-* **Customer** means a User who requests or receives Services from a Service Provider through the Platform.
-
-* **Employee User** means an individual user associated with a Business Account (for example, staff of a Service Provider) who can view or manage bookings and communications on behalf of that Business Account.
-
-* **Job** or **Service Job** means the work or services to be performed by a Service Provider under a Booking.
-
-* **Platform** or **Service** has the meaning given in section 1 and includes the Website, App, and related systems.
-
-* **Service Provider (SP)** means a User (including a Business Account and its Employee Users) who offers or performs Services for Customers through the Platform.
-
-* **Services** means trade and other services offered by Service Providers through the Platform (for example, electrical, plumbing, cleaning, or maintenance services), but not the operation of the Platform itself.
-
-* **Small Business Customer** means a Customer who acquires Services for business purposes and employs fewer than 20 persons.
-
-* **Stripe** and **Stripe Connect** mean the third-party payment processing services used by Help Nearby to process payments and make payouts.
-
-* **User** means any person or entity that accesses or uses the Platform, including Customers, Service Providers, Business Accounts, and Employee Users.
-
-Other terms are defined where they first appear.
+* **Account** means a registered user login on the Platform.
+* **Adjustment Note** or **Credit Note** means a document issued by a Service Provider through Provider Studio reducing the amount payable (and, where GST-registered, adjusting the GST payable and labelled as an Adjustment Note) under a previously issued Invoice.
+* **Australian Consumer Law** or **ACL** means Schedule 2 to the *Competition and Consumer Act 2010* (Cth).
+* **Business Workspace** (or **Business Account**) means an operational business profile and CRM workspace within Provider Studio managed by a Service Provider (including any additional trading-name workspaces created under that Account and any authorised Team Members).
+* **Consumer** means a Customer who acquires Services or Platform services of a kind ordinarily acquired for personal, domestic, or household use or consumption, or otherwise within the meaning of section 3 of the Australian Consumer Law.
+* **Customer** or **Direct Client** means any person, household, landlord, tenant, property manager, or organisation that receives a Quote Link or Invoice Link from a Service Provider, or whose contact, property, enquiry, or job details are managed by a Service Provider in Provider Studio.
+* **External AI Client** means a third-party artificial intelligence assistant, agent, or application (such as Anthropic Claude, OpenAI ChatGPT, Cursor, or another MCP-compatible client) authorised by a Business Workspace via OAuth 2.1 or a scoped connection key to interact with the Platform's MCP endpoints.
+* **Invoice Link** means a unique tokenised web link (`/i/...`) generated through Provider Studio allowing a Customer to view an invoice or credit note (adjustment note), pay an outstanding balance online, and download a PDF receipt without creating an Account.
+* **Job** means the trade, cleaning, lawn, maintenance, repair, or other services quoted, scheduled, or performed by a Service Provider for a Customer (including visits within a recurring job series).
+* **Provider Client Data** means the Customer names, contact details, ABNs, property addresses, site access notes, enquiries, quotes, job notes, checklists, job costing data, photos, and invoices entered or imported into a Business Workspace by or on behalf of a Service Provider.
+* **Provider Studio** (or **Studio**) means Help Nearby's cloud business management, CRM, field execution, invoicing, and AI integration software.
+* **Provider Terms** means any custom booking, payment, cancellation, warranty, or trade terms (`termsText` or `termsUrl`) configured by a Service Provider and displayed to a Customer on a Quote Link or Public Provider Page.
+* **Public Provider Page** means a Service Provider's shareable public web profile (`/@handle` or `/providers/...`) hosted on the Platform.
+* **Quote Link** means a unique tokenised web link (`/e/...`) generated through Provider Studio allowing a Customer to compare quote options, select optional extras, accept applicable Terms & Conditions, and pay any required deposit without creating an Account.
+* **Service Provider** means an independent sole trader, partnership, company, or organisation (including its authorised Team Members) that uses Provider Studio or claims a Public Provider Page.
+* **Services** means the trade, cleaning, maintenance, property care, or other services offered or performed by a Service Provider (and **not** the software operated by Help Nearby).
+* **Small Business** has the meaning given in section 23(4) of the Australian Consumer Law (including a business that employs fewer than 100 persons or has an annual turnover of less than AUD \$10,000,000).
+* **Stripe** and **Stripe Connect** mean the third-party payment processing infrastructure provided by Stripe Payments Australia Pty Ltd (ABN 66 160 180 343) and its affiliates.
+* **Team Member** (or **Employee User**) means an owner, manager, dispatcher, worker, or accountant invited or authorised to access a Business Workspace on behalf of a Service Provider.
+* **Unclaimed Listing** means an informational public business listing compiled from publicly available sources that has not yet been claimed by the business owner.
 
 ---
 
-# User Eligibility
+# Nature of the Platform
 
-**Age and capacity**. You must be at least 18 years old and have the legal capacity to enter into binding contracts to create an Account or use the Platform. By using the Platform, you warrant that you meet these requirements. 
+## Cloud Software Provider, Not a Trade Contractor
 
-**Location**. The Platform is intended for use in Australia. If you access the Platform from outside Australia, you are responsible for compliance with local laws where they apply. 
+Help Nearby provides cloud CRM, quoting, invoicing, and AI workflow software (**Provider Studio**) and hosts shareable **Public Provider Pages**. Help Nearby does **not** operate as a trade contractor, builder, employer, labour-hire agency, or consumer lead-auction marketplace, and does **not** perform, supervise, direct, schedule, price, or guarantee any Services. Consumer marketplace directory search, category browsing, lead-matching, and marketplace booking checkout features (`/marketplace`, `/search`, `/services`, `/providers`, `/get-quotes`) are currently paused; Customers engage Service Providers directly via shared Quote Links, Invoice Links, or direct contact details on a Public Provider Page.
 
-**Service Providers**. To act as a Service Provider on the Platform, you must: 
+## Direct Contracts Between Service Providers and Customers
 
-* comply with all laws, regulations, and industry standards that apply to the Services jobs you offer (including licensing, registration, and insurance requirements); 
+Every contract for the supply of Services is formed **directly between the relevant Service Provider and the Customer**. Help Nearby is not a party to any contract for Services and is not a partner, joint venturer, agent, employer, or fiduciary of any Service Provider or Customer. Service Providers retain complete commercial autonomy over their prices, quote options, Provider Terms, working hours, tools, and methods of work.
 
-* provide information and documentation we reasonably request for verification (for example, identity documents, trade licences, insurance certificates); and 
+## Australian Consumer Law Rights Preserved
 
-* ensure all information you provide remains accurate, up to date, and not misleading. 
+Nothing in these Terms excludes, restricts, or modifies any consumer guarantee, right, or remedy conferred by the **Australian Consumer Law** or any other applicable Australian law that cannot be lawfully excluded, restricted, or modified by agreement.
 
-* Service Providers must hold an Australian Business Number (ABN) or be in the process of applying for one within 14 days of account approval. 
+## Offline Payments Permitted at Zero Fee
 
+Service Providers using Provider Studio are expressly permitted to accept and record offline payments from their Customers—including cash, EFT/bank transfer, or PayID—at **\$0 Help Nearby fee**. Recording offline settlements against Invoices is a standard feature of Provider Studio and never breaches these Terms.
 
-We may refuse, suspend, or revoke your ability to act as a Service Provider at our discretion if we believe you do not meet these requirements. 
+## ABN Checks vs Licensing and Insurance Verification
 
----
-
-# Account Registration
-
-**Creating an Account**. To access most features of the Platform, you must register and create an Account. You agree to: 
-
-* provide true, accurate, current, and complete information; 
-
-* keep your Account details up to date; and 
-
-* not create an Account for anyone other than yourself (or your organisation, where you are authorised to do so). 
-
-**Business Accounts and Employee Users**. If you create a Business Account (where this feature is available): 
-
-* you are responsible for all activity occurring under that Business Account and its Employee Users; 
-
-* you must ensure that each Employee User is authorised to act on your behalf and complies with these Terms; and 
-
-* you acknowledge that certain information (such as bookings, job history, messages, and earnings) may be visible to Business Account administrators. 
-
-**Account Security**. You are responsible for maintaining the confidentiality and security of your login credentials and for all activity under your Account. You must:
-
-* not share your password with any third party;
-
-* notify us immediately if you suspect unauthorised access or use of your Account; and
-
-* use strong, unique passwords and take reasonable steps to protect your devices and systems.
-
-We are not liable for any loss arising from your failure to safeguard your Account credentials.
-
-**Account Suspension and Termination**. We may suspend, restrict, or terminate your Account at any time if we reasonably believe that: 
-
-* you have breached these Terms or any other policy; 
-
-* your conduct may harm other Users, Service Providers, Customers, or Help Nearby; or 
-
-* your Account is being used for fraudulent or unlawful purposes. 
-
-You may close your Account at any time by following the in‑app process or contacting us. Closing your Account does not affect any rights or obligations that have already arisen (for example, outstanding payments, disputes, or our rights). 
+Help Nearby validates Australian Business Numbers (ABNs) (using ATO format checksums and Australian Business Register (ABR) verification) and relies on Stripe Connect to verify identity and bank details for payouts. However, **Help Nearby does not verify or monitor trade licences, contractor registrations, police/working-with-children checks, or insurance policies** held by Service Providers. Customers must independently sight and verify current trade licences (for example, via NSW Fair Trading, Victorian Building and Plumbing Commission, or QBCC registers) and public liability or home warranty insurance certificates directly with the Service Provider before authorising work—particularly for licensed electrical, plumbing, gasfitting, air-conditioning, or residential building work.
 
 ---
 
-# Marketplace Nature of the Platform
+# Eligibility, Accounts, Multi-Business Workspaces & Team Access
 
-**Help Nearby is a marketplace, not a service provider**. Help Nearby operates a digital marketplace that connects Customers with independent Service Providers. We do not provide, perform, supervise, or guarantee any Services. All Services are carried out by Service Providers acting in their own capacity and not as our employees, agents, or representatives of Help Nearby. 
+## Age and Legal Capacity
 
-While Help Nearby does not perform Services, we acknowledge that under Australian Consumer Law we may have certain non-excludable obligations in relation to the Platform itself and, in limited circumstances, in relation to Services facilitated through the Platform. Where such obligations apply and cannot be excluded, our liability is limited to the extent permitted by law. 
+You must be at least 18 years old and have legal capacity to enter into binding contracts to create an Account, manage a Business Workspace, or approve a Quote Link.
 
-**No employment or partnership**. Nothing in these Terms creates any employment, partnership, joint venture, agency, or fiduciary relationship between Help Nearby and any User. Service Providers use the Platform as independent businesses. Each Service Provider is responsible for determining and meeting their own legal obligations, including tax, superannuation (if applicable), and insurance requirements that apply to their business activities. 
+## Guest Quote and Invoice Links & Electronic Signatures
 
-**Agreements between Users**. When a Customer and a Service Provider agree to a Booking (including any Change Orders), a separate contract for the Services is formed directly between them. Help Nearby is not a party to that contract. We are not responsible for: 
+Customers do not need to register an Account to view a Quote Link, approve a quote, pay a deposit or Invoice Link, or download a receipt. Under the *Electronic Transactions Act 1999* (Cth) and *Electronic Transactions Act 2000* (NSW), when a Customer enters their full name, ticks the Terms & Conditions acceptance checkbox, and clicks approve on a Quote Link, the Customer intends to sign and be legally bound by:
 
-* the quality, safety, or outcome of any Services; 
+* the quoted scope, pricing, deposit, and Provider Terms displayed on that Quote Link (which are frozen in an immutable approval snapshot recording acceptance and the Provider Terms text/URL at the time of approval); and
+* the payment, refund, acceptable-use, and dispute provisions of these Terms.
 
-* whether a Service Provider holds appropriate qualifications or licences at all times; or 
+## Service Provider Eligibility & Payout Readiness
 
-* any loss, damage, or injury arising from a Job, except to the limited extent required by law.
+You may create a Service Provider Account and configure quote templates immediately. However, before accepting online card deposits or Invoice payments via Stripe Connect, you must:
 
-**Verification and checks**. We may, but are not obliged to, carry out identity, licence, or other checks on Service Providers. Our checks are based on information provided to us and are not a guarantee of a Service Provider’s suitability, reliability, or ongoing compliance. You should make your own enquiries before engaging or accepting a Job. 
+* hold an active 11-digit Australian Business Number (ABN) verified against the ABR and complete Stripe Connect's Australian identity and verification requirements;
+* nominate a valid Australian bank account held in Australia;
+* hold and maintain all licences, registrations, permits, and insurances legally required to advertise, quote, and perform your Services; and
+* ensure your GST registration setting in Provider Studio accurately reflects whether your ABN is registered for GST with the Australian Taxation Office (ATO).
 
-Customers are strongly encouraged to: 
+## Multiple Business Workspaces & Shared ABN Rules
 
-* ask Service Providers for proof of current licenses and insurance before work commences; 
+An Account holder may create more than one Business Workspace (for example, to operate multiple registered trading or business names under a single sole trader or company structure) using the workspace switcher:
 
-* verify Service Provider credentials independently for high-risk work (electrical, gas, structural); and 
+* **Same ABN / Multiple Trading Names:** A single legal entity holding one active ABN may operate multiple Business Workspaces for its registered business names and inherit a single verified Stripe Connect payout account across those workspaces.
+* **Mandatory ABN-Level GST Consistency:** Under Australian tax law, GST registration applies to the legal entity (ABN), not to individual trading names. All Business Workspaces operating under the same ABN **must** maintain the same GST registration status (`gst_registered`), and Provider Studio automatically synchronises your GST registration toggle across workspaces sharing the same ABN. You must not attempt to configure one workspace under an ABN to charge GST while configuring another workspace under the same ABN as GST-free.
+* **Separate Legal Entities:** If you operate a separate legal entity with a different ABN (such as a separate Pty Ltd company or partnership), that workspace must record its own ABR-verified ABN, accurate GST status, and separate Stripe Connect account.
 
-* report any concerns about qualifications immediately. 
+## Team Members & Workplace Surveillance Compliance
 
-**Off‑platform dealings**. To protect Users and the viability of the Platform, you must not: 
+If you invite or authorise Team Members (such as managers, dispatchers, workers, or accountants) to access your Business Workspace:
 
-circumvent or attempt to circumvent our fees or systems. 
-
-We may suspend or terminate your Account if we reasonably believe you are doing so. 
-
-Automated Decision Making The use of various algorithms that may not involve human input are used or could be used in the future to rank SPs in search results or the home page, remove users based off violations of policies or match SPs to customers based off their needs. 
-
----
-
-# Service Provider Responsibilities
-
-If you are a Service Provider, you agree that: 
-
-* you will provide Services with due care, skill, and diligence, in a professional manner and in accordance with all applicable laws, regulations, and standards; 
-
-* you will hold, and maintain for the duration of your use of the Platform, all licences, registrations, certifications, and insurances required to perform the Services you offer; 
-
-* you will ensure information on your profile (including pricing, availability, qualifications, and service descriptions) is accurate, not misleading, and kept up to date; 
-
-* you will only accept Bookings that you are reasonably able to complete at the agreed time and scope; 
-
-* you will communicate promptly and respectfully with Customers and Help Nearby staff; 
-
-* you will maintain appropriate public liability and other insurance based on the nature of your work; and 
-
-* you will comply with our Policies stated in this, all other legal documents and all other policies we publish. 
-
-* comply with anti-discrimination laws when offering or providing Services, including making reasonable adjustments for Customers with disabilities where required by the Disability Discrimination Act 1992; 
+* you are responsible for assigning appropriate role permissions and for all actions taken by your Team Members; and
+* **Workplace GPS Surveillance Warranty:** Provider Studio and the mobile App include optional field-execution features (`Clock In`, `Clock Out`, and `On My Way` arrival ETA alerts) that capture the device's GPS coordinates at the time those actions are triggered. Before requiring or permitting any employee or worker to use GPS-enabled features on a work or personal device, you warrant that you have complied with all applicable Australian workplace surveillance laws—including providing **at least 14 days' prior written notice** setting out the nature, purpose, and timing of GPS tracking where required under the *Workplace Surveillance Act 2005* (NSW), and equivalent requirements under the *Workplace Privacy Act 2011* (ACT), *Surveillance Devices (Workplace Privacy) Act 2006* (VIC), *Surveillance Devices Act 1998* (WA), and *Surveillance Devices Act 2007* (NT).
 
 ---
 
-# Customer Responsibilities
+# Pricing & Platform Fees
 
-If you are a Customer, you agree that: 
+## Current Free SaaS Access & Zero Platform Markup
 
-* you will provide clear, accurate, and complete information about each Job, including access, site conditions, and any relevant risks or constraints; 
+Provider Studio is currently provided at **\$0 AUD per month** with **0% Help Nearby platform markup** on Quotes and Invoices:
 
-* you will ensure that the property or Job site is safe and that you have the legal right to request the Services at that location; 
+* **Subscription fee:** \$0 / month.
+* **Online card and wallet payments:** When a Customer pays a Quote deposit or Invoice online via Visa, Mastercard, Apple Pay, Google Pay, or another Stripe-enabled method, Help Nearby adds **0% platform markup**—only Stripe Australia's applicable payment processing fees apply and are deducted from settlement amounts in accordance with Stripe's published schedules.
+* **Offline payments:** Recording cash, EFT/bank transfer, or PayID payments in Provider Studio incurs **\$0 fee**.
 
-* you will not request or permit any illegal work, or work that requires a licensed professional to be carried out by an unlicensed person; 
+## Future Plan or Fee Changes
 
-* you will cooperate with the Service Provider, including providing access at the agreed time and responding to reasonable requests for information; 
+If Help Nearby introduces optional paid plans, add-on features, or changes to platform fee rates in the future:
 
-* you will pay all amounts due for Bookings and approved Change Orders in accordance with these Terms and any applicable policies; and 
-
-* you will treat Service Providers, Help Nearby staff, and other Users with respect and in accordance with our Acceptable Use Policy. 
-
-If you fail to meet these obligations, a Service Provider may be entitled to treat the Booking as cancelled by you, and cancellation or call‑out charges may apply in accordance with our Cancellation & Refund Policy. 
-
----
-
-# Accuracy of Public Information 
- 
-If you are aware that Help Nearby displays inaccurate public information about your business (whether on an Unclaimed Listing or otherwise), you must: 
-
-* notify us promptly at contact@helpnearby.com.au; or   
-
-* claim your listing and correct the information. 
-
-Failure to correct inaccurate information that could mislead customers may result in liability under Australian Consumer Law. 
-
-You acknowledge that failing to meet these obligations may result in warnings temporary suspension, or permanent removal from the Platform, and may affect your ratings and visibility. 
+* we will give Account holders at least **30 days' prior written notice** via email and in-app notification before any new fee applies; and
+* you will **never** be automatically billed a recurring subscription fee unless you actively opt in and authorise a payment method.
 
 ---
 
-# Bookings, Cancellations & Change Orders
+# Quotes, Building Compliance, Tax Invoices & Credit Notes
 
-**Creating a Booking**. A Booking is created when: 
+## Provider-Issued Quotes, Deposits & Variations
 
-* a Customer submits a Service job request via the Platform; and 
+When a Service Provider sends a Quote Link (`/e/...`) via Provider Studio:
 
-* a Service Provider accepts that request (including any quoted price, time window, and Job description) through the Platform. 
+* the Service Provider sets the scope of work, up to 5 package options, optional add-ons, GST treatment, deposit requirement (percentage, fixed dollar, or none), expiry date, and any custom **Provider Terms** displayed on the Quote Link;
+* a binding agreement between the Customer and the Service Provider is formed when the Customer enters their full name, ticks the Terms & Conditions checkbox, approves the quote, and (where required) pays the specified deposit; and
+* mid-job scope additions should be issued and approved as a **Variation Quote** linked to the Job before additional work proceeds.
 
-The Booking details as recorded on the Platform form part of the agreement between the Customer and the Service Provider. 
+## State Residential Building Laws, Deposit Caps & Licence Disclosures
 
-**Change Orders**. If, during a Job, the scope of work changes (for example, additional tasks, materials, or time), the Customer and Service Provider must record the variation as a Change Order via the Platform. Any additional amounts payable will be added to the Booking Amount or charged separately, as shown in the Platform interface. Please see section 8 Cancellations and Refund Policy for more. 
+Software defaults and flexible deposit fields in Provider Studio do **not** override Australian state or territory trade and residential building laws. If you perform regulated residential building work or specialist trade work (including carpentry, renovations, structural landscaping, external painting, roofing, electrical wiring, plumbing, drainage, gasfitting, or air-conditioning), **you are solely responsible for ensuring your Quotes, deposits, contracts, and profile disclosures comply with applicable state and territory legislation**, including:
 
-**Cancellations**. Cancellation and refund rules are set out in our Cancellation & Refund Policy, which forms part of these Terms. In summary: 
+* **Contractor Licence Numbers:** Entering and displaying your valid contractor or trade licence number (via the optional Contractor Licence Number setting in Provider Studio, which renders on Public Provider Pages, Quote Links, Invoice Links, and PDF receipts) wherever required by state or territory law;
+* **Statutory Maximum Deposit Caps:** Ensuring any upfront deposit requested on a Quote Link does not exceed the statutory cap in the state or territory where the work is performed—including **10%** for residential building work under section 8 of the *Home Building Act 1989* (NSW), **5%–10%** under the *Domestic Building Contracts Act 1995* (VIC) and *Queensland Building and Construction Commission Act 1991* (QLD), **6.5%** (between \$7,500 and \$500,000) under the *Home Building Contracts Act 1991* (WA), and **\$1,000 or 5%** under the *Building Work Contractors Act 1995* (SA);
+* **Mandatory Written Contracts:** Providing and executing a compliant statutory written contract (containing all prescribed clauses, plans, specifications, and cooling-off notices) whenever the job value exceeds the relevant state threshold (such as **over \$5,000 incl. GST** for Small Jobs Contracts and **over \$20,000** for Major Works Contracts in NSW)—rather than relying solely on a short quote summary; and
+* **Home Warranty / Indemnity Insurance:** Obtaining required Home Building Compensation (NSW), Domestic Building Insurance (VIC), or equivalent state indemnity cover—and providing the insurance certificate to the homeowner **before** requesting or accepting any deposit or payment—for jobs exceeding the applicable statutory threshold (such as **over \$20,000 in NSW**).
 
-* Customers may cancel a Booking via the Platform, but cancellation fees or forfeiture of some or all of the Booking Amount may apply depending on the timing and circumstances; 
+Any in-app non-blocking deposit/threshold warnings (such as reminders on quotes exceeding \$5,000 or deposits exceeding 10%) or AI compliance warnings shown in Provider Studio are general informational prompts only and do not constitute legal advice.
 
-* Service Providers should avoid cancelling Bookings except where necessary. Cancellation fees may apply depending on the timing and circumstances. Repeated cancellations may affect ratings and access to the Platform; and 
+## Warranties Against Defects (ACL Regulation 90)
 
-* if a Service Provider cancels or fails to attend a Booking, the Customer may be entitled to a refund and/or assistance in finding a replacement Service Provider. 
+If you include any express workmanship warranty, reclean promise, or satisfaction guarantee in your Provider Terms, AI Business Rules, or Quotes (for example, a *"72-hour satisfaction reclean"* or *"12-month workmanship warranty"*), you must comply with section 102 of the Australian Consumer Law and **Regulation 90 of the *Competition and Consumer Regulations 2010* (Cth)**, including displaying your business name, street address, phone number, email address, warranty duration, claim procedure, whether the Customer bears claim expenses, and the mandatory prescribed statement (which can also be inserted via Provider Studio's ACL Regulation 90 helper):
 
-**No‑shows and access issues**. If a Customer does not provide access or is not present at the Job location at the agreed time (and has not cancelled in accordance with the Cancellation & Refund Policy), the Service Provider may treat the Booking as cancelled by the Customer and may be entitled to a cancellation or call‑out fee. 
+*"Our goods and services come with guarantees that cannot be excluded under the Australian Consumer Law. For major failures with the service, you are entitled: to cancel your service contract with us; and to a refund for the unused portion, or to compensation for its reduced value. You are also entitled to choose a refund or replacement for major failures with goods. If a failure with the goods or a service does not amount to a major failure, you are entitled to have the failure rectified in a reasonable time. If this is not done you are entitled to a refund for the goods and to cancel the contract for the service and obtain a refund of any unused portion. You are also entitled to be compensated for any other reasonably foreseeable loss or damage from a failure in the goods or service."*
 
-If a Service Provider fails to attend without reasonable notice, Help Nearby may, at its discretion, provide support to the Customer, including facilitating refunds or alternative arrangements. However, Help Nearby is not responsible for delays or failures by Service Providers. 
+## Tax Invoices, Credit Notes (Adjustment Notes) & No Tax/BAS Agent Advice
 
-More information about this can be found in the Cancellation and Refund policies document. 
-
----
-
-# Payments and Payment Processing 
-
-**Payment processing**. Payments on the Platform are processed by Stripe and/or Stripe Connect on our behalf. By using the Platform, you agree to comply with Stripe’s terms and conditions, which may be presented to you when adding a payment method or onboarding as a Service Provider. 
-
-**Booking Payments**. Unless otherwise stated, Customers are charged the Booking Amount when a Booking is confirmed. The Booking Amount is processed under arrangements facilitated by Stripe Connect and held by the relevant payment provider until the Job is completed or a refund is processed in accordance with these Terms and our policies. 
-
-**Service fees**. Help Nearby may charge: 
-
-* Customers a service fee included in the total price shown at checkout; and 
-
-* Service Providers a platform or transaction fee deducted from payouts. 
-
-Applicable fees will be displayed in the Platform at the time of Booking or onboarding. We may change our fee structure from time to time by updating the Platform and these Terms. 
-
-* A Job will be treated as completed for the purposes of releasing the Booking Amount when: 
-
-* the Customer and the Service Provider have both marked the Job as completed through the Platform; or 
-
-* neither party has marked the Job as completed, but no party has notified us of a dispute through the Platform or via the contact details in section 20 within 7 days after the scheduled completion time shown in the Platform (deemed completion). 
-
-Once a Job is treated as completed under this section, and subject to any hold periods, compliance checks, or disputes raised under section 20: 
-
-* the net amount payable to the Service Provider (after our fees and any applicable adjustments) will be released via Stripe Connect to the payout method nominated by the Service Provider; and 
-
-* any remaining funds, if applicable, will be handled in accordance with our Cancellation & Refund Policy. 
-
-**Chargebacks and reversals**. If a payment is reversed, disputed, or charged back by a Customer’s bank or card issuer: 
-
-* Help Nearby may suspend payouts related to the disputed transaction; 
-
-* the relevant Service Provider may be required to reimburse Help Nearby for any amounts already paid out; and 
-
-* we may recover such amounts by deducting from future payouts or by other lawful means. 
-
-Before deducting disputed amounts from future payouts, we will: 
-
-* notify you of the chargeback or reversal; 
-
-* provide you with an opportunity to respond within 7 business days; 
-
-* consider any evidence you provide; and 
-
-* advise you of our decision and any deductions prior to processing. 
-
-You may dispute our decision by following the complaints process in Section 20. 
-
-**Taxes**. Service Providers are solely responsible for determining and meeting their tax obligations (including GST, income tax, and any other taxes) arising from their use of the Platform and the Services they provide. Help Nearby does not act as a tax agent and does not provide tax advice. 
+* **Tax Invoices & Adjustment Notes:** Provider Studio generates Invoices (individually or in batches), PDF receipts, and Credit Notes (`CN-...`) based on the ABN, business name, optional licence number, customer ABN, and GST settings supplied by the Service Provider. Where a Service Provider is registered for GST, Credit Notes are labelled as **Adjustment Notes** on Invoice Links and PDF receipts. You are solely responsible for ensuring you only charge GST when registered (or required to be registered) for GST, that tax invoices of **AUD \$1,000 or more** (incl. GST) include the buyer's identity or ABN as required under section 29-70 of the *A New Tax System (Goods and Services Tax) Act 1999* (Cth), and that any Credit Note reducing GST on a previously issued tax invoice meets ATO **Adjustment Note** requirements under section 29-75 of that Act.
+* **Software Only — Not a Tax or BAS Agent:** Provider Studio's **Tax & BAS** dashboard, financial summaries, job costing calculations, expense ledger, GST calculations, and Xero/MYOB CSV exports are automated record-keeping tools only. Help Nearby Pty Ltd is **not** a registered Tax Agent or BAS Agent under the *Tax Agent Services Act 2009* (Cth) and does not provide tax, BAS, financial, or accounting advice. You should verify all figures with a registered tax or BAS professional before lodging returns with the ATO.
 
 ---
 
-# Reviews & Ratings
+# Payment Processing, Weekly Payouts, Card Surcharging Ban & Negative Balances
 
-**Leaving reviews**. The Platform may allow Customers and Service Providers to rate and review each other after a Job. Reviews must be honest, fair, and based on your own firsthand experience. 
+## Stripe Connect Processing
 
-Review guidelines When posting a review, you must not: 
+All online card and digital wallet payments on Quote Links and Invoice Links are processed in Australian Dollars (AUD) by **Stripe Payments Australia Pty Ltd** via **Stripe Connect**. By onboarding for payouts or making an online payment through the Platform, you agree to be bound by the [Stripe Connected Account Agreement](https://stripe.com/au/legal/connect-account) and the [Stripe Services Agreement](https://stripe.com/au/legal/ssa), as updated by Stripe from time to time.
 
-* use offensive, abusive, or hateful language; 
+## No Escrow or Financial Services Licence
 
-* include defamatory, misleading, or false statements; 
+Help Nearby does **not** hold funds in a trust or escrow account and does not provide banking facilities or regulated financial products under an Australian Financial Services Licence (AFSL). Funds are processed and settled through Stripe's regulated payment infrastructure. **No interest** accrues or is payable to any User on pending settlement or wallet balances.
 
-* include personal information about another person without their consent; 
+## 7-Day Weekly Payout Schedule (Wednesdays)
 
-* reference ongoing legal proceedings; or 
+Cleared online Quote deposits and Invoice payments are credited to your Provider Studio payout ledger (net of applicable Stripe processing fees) and paid out on a **7-day weekly payout cycle**:
 
-* organise or participate in campaigns to manipulate ratings. 
+* **Weekly Wednesday Batch:** Payout transfers are initiated **every Wednesday** (Australian Eastern Time) for eligible cleared balances via Stripe Connect to your nominated Australian bank account.
+* **Bank Clearing Time:** Once initiated on Wednesday, funds typically arrive in standard Australian bank accounts within **1–2 business days**, depending on your financial institution and Stripe's settlement rules.
+* **Verification & Risk Holds:** Payouts require an active, verified Stripe Connect account (`stripe_payouts_enabled`). Stripe or Help Nearby may temporarily delay or hold a payout where required to complete KYC/AML verification, investigate suspected fraud or unlawful card testing, resolve an active chargeback or payment dispute, or comply with a court or regulatory order. We will notify you of the reason for any hold placed by Help Nearby.
 
-Use of Reviews Reviews form part of a User’s profile and may be visible to other Users and visitors to the Platform. Help Nearby may use reviews, ratings, and related information for: 
+## Prohibition on Payment Card Surcharging (Effective 1 October 2026)
 
-* operating and improving the Platform; 
+In accordance with Reserve Bank of Australia (RBA) payment reforms and Visa, Mastercard, eftpos, and American Express network rules effective **1 October 2026**, **Service Providers must not impose any separate payment surcharge on Customers for paying by debit, prepaid, or credit card** (including Apple Pay and Google Pay). Service Providers must include their ordinary costs of doing business within their upfront quoted package and service prices in compliance with Australian Consumer Law single-pricing rules (section 48 of the ACL).
 
-* fraud detection, safety, and risk analysis; and 
+## Refunds, Chargebacks & 3-Step Negative Balance Recovery Waterfall
 
-* marketing and promotional activities (for example, displaying anonymised quotes). 
+As the merchant supplying the Services, the Service Provider is financially responsible for all Customer refunds, Credit Notes, payment reversals, and card-network chargebacks (together with any standard dispute fee charged by Stripe) relating to its Quotes and Invoices.
 
-Moderation We are not obliged to monitor or moderate reviews but may do so at our discretion. We may edit, hide, or remove any review that we consider breaches these Terms, is unlawful, or is otherwise inappropriate. 
+If a refund, reversal, or upheld chargeback occurs **after** the relevant funds have already been paid out in a weekly Wednesday payout run (resulting in a negative balance on your ledger or Stripe Connected Account), you authorise Help Nearby and Stripe to recover the negative balance in the following order:
 
-## Third-Party Reviews 
+1. **Step 1 — Payout Offset:** Deducting the amount owing from any pending or future weekly payouts across Business Workspaces operating under the same ABN / Stripe Connect account;
+2. **Step 2 — Automatic Bank Account Debit (BECS Direct Debit):** Automatically debiting your nominated external Australian bank account via Stripe Connect (`debit_negative_balances`) in accordance with the direct debit authority granted under your Stripe Connected Account Agreement; and
+3. **Step 3 — Direct Reimbursement Invoice:** If payout offset and automatic bank debit are unsuccessful or insufficient (for example, due to insufficient funds or a closed bank account), paying Help Nearby within **14 days** of our written reimbursement notice.
 
-Unclaimed Listings may display reviews (not including text) collected from public review platforms (such as Google Reviews, Facebook, or ProductReview.com.au). These reviews: 
-
-* are provided for informational purposes only; 
-
-* reflect the opinions of third-party users, not Help Nearby; 
-
-* may not be current or verified; 
-
-* are attributed to their original source; and 
-
-* will be removed upon request from the business owner or original reviewer. 
-
-Help Nearby is not responsible for the accuracy or content of third-party reviews. To remove a third-party review, contact us at contact@helpnearby.com.au. 
+**Fair Notice on Chargebacks:** Where a Customer initiates a card chargeback, we will notify you promptly by email and give you **7 business days** to submit supporting job evidence (such as the approved Quote Link snapshot, completed checklists, and timestamped before-and-after job photos) so we can submit that evidence to Stripe and the card network on your behalf before any final chargeback loss is enforced.
 
 ---
 
-# Prohibited Conduct
+# AI Assistant Integrations (MCP & OAuth) & Action Governance
 
-This section 11 (together with section 12) constitutes our **Acceptable Use Policy**. 
+## Connecting External AI Clients
 
-You must use the Platform only for lawful purposes and in accordance with these Terms. You must not: 
+Provider Studio allows Business Workspace owners and authorised managers to connect External AI Clients (such as Claude, ChatGPT, Cursor, or other MCP-compatible assistants) via **OAuth 2.1 with PKCE** (`/oauth/authorize`) or scoped MCP connection keys, and to export or serve compiled business context (your **Business World Model**, including live service prices, GST settings, optional contractor licence number, brand voice presets, sample replies, and business policies).
 
-* violate any applicable law or regulation; 
+## Scoped Access, Approval-Queued Proposals & Direct Operational Tools
 
-* use the Platform to request, offer, or perform any illegal or unsafe Services; 
+Help Nearby uses permission scopes (`read:*` and `write:*`) and tiered execution safeguards for connected External AI Clients:
 
-* circumvent or attempt to circumvent our fees, payment systems, or security measures; 
+* **Read-Only Access:** Scoped read tools allow your connected External AI Client to read business context, service templates, client records, enquiries, jobs, recurring series, team members, quotes, unpaid invoices, expenses, financial summaries, and calendar links so it can assist you accurately without inventing prices.
+* **Approval-Queued Proposal Workflows (Activity & Approvals):** Proposal tools for drafting quotes, issuing/sending public Quote Links (`/e/<token>`), converting customer enquiries into quotes, drafting mid-job variations, proposing visit reschedules, drafting tax invoices, recording offline payments, queueing overdue invoice reminders, proposing governed business rules, and submitting bulk data imports queue in **Activity & Approvals** for explicit human owner confirmation by default. Business Workspace owners may optionally enable **Auto-Approval / Standing Rules** allowing specific untainted low- or medium-risk proposals within owner-defined dollar limits to execute automatically with audit logging and one-click undo where reversible. High-risk financial actions (such as refunds, credit notes, payouts, bank changes, or commands flagged as tainted by untrusted external prompt text) always require explicit human confirmation.
+* **Scoped Direct Operational Tools:** Where a Business Workspace owner grants the relevant write scopes (`write:clients`, `write:jobs`, `write:invoices`, `write:business`, or `write:rules`) to an External AI Client, designated operational MCP tools execute directly on the Business Workspace when invoked by that authorised AI client—including creating or updating CRM clients, enquiries, jobs, recurring job series, team assignments, calendar-sync updates, service templates, business expenses, public profile details, business rules/voice preferences, and triggering single or batch invoice/receipt emails. You should only grant write scopes to External AI Clients you trust and review your External AI Client's confirmation prompts before permitting write actions.
 
-* create Accounts using false information or on behalf of others without authorisation; 
+## Provider Responsibility & Third-Party AI Disclaimers
 
-* scrape, harvest, or collect information from the Platform (including email addresses or phone numbers) for spam or unsolicited communications; 
+When you connect an External AI Client:
 
-* interfere with or disrupt the operation of the Platform or any networks or systems connected to it; 
-
-* upload or transmit any malicious code, virus, or other harmful material; 
-
-* impersonate any person or entity, or misrepresent your affiliation with any person or entity; 
-
-* harass, threaten, or abuse other Users or Help Nearby staff; 
-
-* post or transmit content that is defamatory, obscene, discriminatory, hateful, or otherwise objectionable; or 
-
-* use the Platform in any manner that, in our reasonable opinion, damages or is likely to damage our reputation or the reputation of other Users.  
-
-* refuse to provide Services to, or accept Bookings from, any person on the basis of a protected attribute (including race, sex, disability, age, sexual orientation, or religion) except where permitted by law;  
-
-We may investigate and take appropriate action for any suspected breach of this section, including suspending or terminating Accounts and, where appropriate, reporting matters to law enforcement or regulators. 
+* you instruct and authorise Help Nearby to transmit relevant Business Workspace data and Provider Client Data to that third-party AI provider (which typically processes data in the United States or other overseas jurisdictions under your separate account and agreement with that AI provider);
+* you acknowledge that generative AI models are non-deterministic and may occasionally misinterpret instructions, omit exclusions, or make errors;
+* **you remain solely responsible** for all actions executed via your authorised MCP scopes, for reviewing AI-drafted quotes, invoices, tax/GST settings, Provider Terms, and customer communications, and for configuring any Auto-Approval Standing Rules; and
+* you may revoke any External AI Client's OAuth token or connection key at any time in **Settings -> AI Assistant**.
 
 ---
 
-# Content & Messaging
+# Client Data, Data Imports & Electronic Communications
 
-**User content**. The Platform may allow you to submit, upload, or transmit content, including text, photos, videos, documents, Job descriptions, quotes, invoices, and messages (“User Content”). You are solely responsible for your User Content. 
+## Ownership of Provider Client Data
 
-By submitting User Content, you grant Help Nearby a non‑exclusive, worldwide, royalty‑free, transferable licence (with the right to sub‑licence) to use, copy, modify, distribute, display, and perform that content as reasonably necessary to operate, promote, and improve the Platform. 
+Service Providers retain ownership of all **Provider Client Data** entered or imported into their Business Workspace. Help Nearby uses Provider Client Data solely to provide, secure, and maintain the Platform in accordance with your instructions and our Privacy Policy. **Help Nearby will never sell your client list or market competing Service Providers to your Direct Clients.**
 
-You warrant that you have all rights necessary to grant this licence and that your User Content does not infringe any third‑party rights or breach any law. 
+## Data Imports & Multi-Contact Properties
 
-**Messaging and communications**. The Platform includes messaging features that allow Customers and Service Providers (and, where relevant, Business Account administrators and Employee Users) to communicate about Jobs. You acknowledge that: 
+Provider Studio allows you to import client records (including multiple contacts per client), enquiries, historical jobs (with invoice and payment status), services, checklists, business policies, and expenses from CSV, Excel (`.xlsx`), JSON, or external software exports (such as ServiceM8, Tradify, Jobber, Xero, or Google Contacts), and to record multiple contacts (such as landlords, tenants, and property managers) and property access notes (such as lockbox or gate codes). You warrant that you have lawful authority and have provided any collection notices required under the *Privacy Act 1988* (Cth) to upload and store that personal information in Provider Studio.
 
-messages sent through the Platform are not private communications between you and the other User; and 
+## Transactional SMS, Email & Spam Act Compliance
 
-* Help Nearby staff may access, review, and use message content for safety, fraud prevention, dispute resolution, and to enforce these Terms. 
+When you send a Quote Link, Invoice Link, batch invoice, payment receipt, overdue invoice reminder, or a Twilio-powered **"On My Way"** live ETA SMS alert through Provider Studio (or via an authorised External AI Client), you instruct Help Nearby to transmit that communication on your behalf and warrant that:
 
-* You must not use the messaging features to send spam, harassment, threats, or content that breaches section 11. 
+* you hold all consents required under the *Privacy Act 1988* (Cth) and the *Spam Act 2003* (Cth) to contact that recipient;
+* you will not use Provider Studio to send unsolicited commercial electronic messages (spam); and
+* you will promptly honour any request by a Customer not to receive non-essential reminders or follow-up messages.
 
-**Content removal** We may remove or restrict access to any User Content or messages that we reasonably believe breach these Terms, are unlawful, or pose a risk to Users or the Platform. 
-
----
-
-# Content & Messaging 
-
-**User content**. The Platform may allow you to submit, upload, or transmit content, including text, photos, videos, documents, Job descriptions, quotes, invoices, and messages (“User Content”). You are solely responsible for your User Content. 
-
-By submitting User Content, you grant Help Nearby a non‑exclusive, worldwide, royalty‑free, transferable licence (with the right to sub‑licence) to use, copy, modify, distribute, display, and perform that content as reasonably necessary to operate, promote, and improve the Platform. 
-
-You warrant that you have all rights necessary to grant this licence and that your User Content does not infringe any third‑party rights or breach any law. 
-
-**Messaging and communications**. The Platform includes messaging features that allow Customers and Service Providers (and, where relevant, Business Account administrators and Employee Users) to communicate about Jobs. You acknowledge that: 
-
-* messages sent through the Platform are not private communications between you and the other User; and 
-
-* Help Nearby staff may access, review, and use message content for safety, fraud prevention, dispute resolution, and to enforce these Terms. 
-
-You must not use the messaging features to send spam, harassment, threats, or content that breaches section 11. 
-
-**Content removal**. We may remove or restrict access to any User Content or messages that we reasonably believe breach these Terms, are unlawful, or pose a risk to Users or the Platform. 
+Quote Links and Invoice Links display a subtle *"Powered by Help Nearby"* software attribution footer.
 
 ---
 
-# Data Security and Breach Notification 
+# Public Provider Pages, Unclaimed Listings & Reviews
 
-Help Nearby takes reasonable steps to protect your personal information from misuse, interference, loss, and unauthorised access. 
+## Claimed Public Provider Pages
 
-In the event of a data breach that is likely to result in serious harm, we will: 
+Service Providers may customise and share their Public Provider Page (`/@handle` or `/providers/...`) as a digital business card displaying their trading name, ABN, optional contractor licence number, bio, service area, services, custom Provider Terms, and verified reviews.
 
-* notify affected individuals as required under the Privacy Act 1988; 
+## Unclaimed Listings
 
-* notify the Office of the Australian Information Commissioner; and 
+Help Nearby maintains a curated set of informational **Unclaimed Listings** compiled from publicly available business information:
 
-* take steps to remediate the breach. 
+* online bookings, quote-request forms, Quote Links, and Stripe payments are **not** enabled on Unclaimed Listings—visitors contact those businesses directly using their public details;
+* Unclaimed Listings are displayed on an informational "as is" basis without endorsement or licence verification by Help Nearby; and
+* if you own a business shown on an Unclaimed Listing, you may **claim it for free** via `/claim/...` (using ABR verification and email OTP or ownership proof) or request **correction or complete removal** at any time by emailing [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au) (removal requests are processed within **7 days** and added to our do-not-rescrape suppression list).
 
-You acknowledge that despite reasonable security measures, no system can be completely secure. Help Nearby is not liable for unauthorised access that occurs despite our reasonable security measures, except where such liability cannot be excluded under the Privacy Act or Australian Consumer Law. 
+## Reviews & Ratings
 
----
-
-# Intellectual Property and Licence to Use the Platform
-
-**Our rights**. The Platform and all associated content (excluding User Content), including software, source code, databases, designs, text, graphics, logos, icons, photographs, and audio‑visual materials ("Help Nearby Content") are owned or licensed by Help Nearby and are protected by copyright, trade mark, and other intellectual property laws.
-
-Subject to your compliance with these Terms, we grant you a limited, non‑exclusive, non‑transferable, revocable licence to access and use the Platform for your personal or internal business purposes. You must not:
-
-* copy, reproduce, modify, distribute, sell, or create derivative works from any Help Nearby Content; or
-
-* reverse engineer, decompile, or attempt to extract the source code of any part of the Platform, except to the extent permitted by law.
-
-**Use of our brand**
-You must not use our trade marks, logos, or branding without our prior written consent, other than as necessary to use the Platform in accordance with these Terms.
-
-## Third-Party Content on Unclaimed Listings 
-
-Content on Unclaimed Listings (including photos, descriptions, and reviews) may be sourced from publicly available websites and directories. Such content remains the property of its original owners. 
-
- 
-
-If you believe content on an Unclaimed Listing infringes your copyright or other intellectual property rights: 
-
-* submit a takedown notice to contact@helpnearby.com.au including: 
-
-  	- identification of the copyrighted work 
-
-  	- location on our Platform (URL) 
-
-  	- proof of ownership 
-
- 	 - contact details 
-
-* we will investigate and, if appropriate, remove the content within 7 business days. 
+Reviews submitted on the Platform must be genuine, honest, firsthand, and free from defamatory, abusive, or personal third-party information. Users must not post fake reviews, offer undisclosed incentives for positive reviews, or manipulate ratings in breach of the Australian Consumer Law. Attributed public rating summaries on Unclaimed Listings will be removed promptly upon request from the business owner.
 
 ---
 
-# Disclaimer
+# User Content, Job Photos & Privacy Safeguards
 
-To the maximum extent permitted by law, the Platform is provided on an “as is” and “as available” basis. While we use reasonable efforts to maintain and operate the Platform, we do not guarantee that it will be uninterrupted, error‑free, secure, or free from viruses or other harmful components. 
+You retain ownership of all photos, checklists, quotes, logos, notes, and documents you upload to the Platform ("User Content"), and grant Help Nearby a non-exclusive, worldwide, royalty-free licence to host, store, format, back up, and display your User Content solely as reasonably necessary to provide and secure the Platform (and, for content you place on a Public Provider Page, to display that page publicly).
 
-Help Nearby does not: 
-
-* endorse, guarantee, or make any representation about any Service Provider, Customer, or Job; 
-
-* guarantee that a particular Service Provider will accept a Booking or that a Job will be completed within any particular timeframe;  
-
-* guarantee any specific outcome or result from the Services; or 
-
-* provide any professional, trade, technical, or legal advice. 
-
-You use the Platform, engage with other Users, and enter into Jobs at your own risk. You are responsible for making your own assessments about the suitability, qualifications, and reliability of Service Providers and Customers. 
-
-Nothing in these Terms excludes, restricts, or modifies any consumer guarantees, rights, or remedies that cannot be excluded under the Australian Consumer Law or other applicable law. Where our liability cannot be excluded but can be limited, it is limited in accordance with section 16. 
-
-## Unclaimed Listings Disclaimer 
-
-For Unclaimed Listings sourced from public data: 
-
-* information is provided "as is" and may be incomplete, outdated, or inaccurate; 
-
-* we have not verified the business's current licensing, insurance, or trading status; 
-
-* bookings cannot be made through Unclaimed Listings - customers must contact the businesses directly; 
-
-* we bear no liability for reliance on unverified public information; and 
-
-* customers should independently verify all details before engaging services. 
-
-To the maximum extent permitted by law, Help Nearby disclaims all liability for Unclaimed Listings, except for liability that cannot be excluded under the Australian Consumer Law. 
+**Residential Privacy & Anti-Doxxing Rules:** When capturing arrival/completion job photos or recording property notes in Provider Studio, Service Providers and Team Members **must** photograph the relevant work area only and must **never** photograph or upload images of children, personal identity documents, financial statements, medical items, or private domestic spaces unrelated to the Job without the occupant's express permission, nor publish any individual's private address or gate codes publicly.
 
 ---
 
-# Limitation of Liability
+# Acceptable Use Policy
 
-**Exclusion of certain loss**. To the maximum extent permitted by law, Help Nearby is not liable for any loss or damage arising out of or in connection with: 
+You must use the Platform only for legitimate, lawful business or domestic service purposes. You must not:
 
-* any act or omission of a Service Provider or Customer; 
+* quote, invoice, or process payments for illegal, fictitious, fraudulent, or prohibited goods or services (including anything on [Stripe's Prohibited and Restricted Businesses list](https://stripe.com/au/legal/restricted-businesses));
+* process cards belonging to yourself or associates to manufacture cash advances, launder funds, or test stolen payment credentials;
+* misrepresent your identity, ABN, GST registration status, trade licence, or insurance coverage;
+* bypass Platform security, probe or scrape Platform endpoints, upload malware, or abuse MCP/OAuth endpoints;
+* use External AI Clients or Platform communications to harass, deceive, unlawfully discriminate against, or spam any person; or
+* obscure mandatory tax, ABN, or legal disclosures on Quote Links or Invoice Links.
 
-* the performance, non‑performance, or quality of any Services; 
+---
 
-* personal injury, death, or property damage arising from a Job; 
+# Data Security & Notifiable Data Breaches
 
-* any unauthorised access to or use of your Account or data; or 
+Help Nearby implements reasonable technical and organisational security controls (including encryption in transit and at rest, row-level database security, role-based access controls, and scoped OAuth/MCP token hashing) to protect Account data and Personal Information. In the event of an eligible data breach likely to result in serious harm under Part IIIC of the *Privacy Act 1988* (Cth) (**Notifiable Data Breaches scheme**), we will promptly contain and assess the incident and notify affected individuals and the Office of the Australian Information Commissioner (OAIC) as required by law.
 
-* any interruption, delay, or failure of the Platform 
+---
 
-except to the extent caused by Help Nearby’s negligence or where liability cannot be excluded by law.
+# Intellectual Property & Copyright Notices
 
-**Limitation of amount**. To the maximum extent permitted by law, and subject to any non‑excludable rights under the Australian Consumer Law, our total aggregate liability to you for all claims arising out of or in connection with the Platform or these Terms is limited to the lesser of: 
+All intellectual property rights in the Platform, Provider Studio software, MCP schemas, templates, designs, source code, and Help Nearby branding belong to Help Nearby Pty Ltd or its licensors. Subject to your compliance with these Terms, we grant you a limited, revocable, non-exclusive, non-transferable licence to use the Platform for your internal business or personal service needs. You must not copy, resell, sublicense, or reverse-engineer any part of the Platform except to the extent permitted by non-excludable law (such as the *Copyright Act 1968* (Cth)).
 
-* the total fees paid by you to us in the 6 months preceding the event giving rise to the claim; and
+If you believe any content on the Platform (including on an Unclaimed Listing) infringes your copyright or trade mark rights, email [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au) with the URL, description of the work, and proof of ownership, and we will review and remove infringing material promptly (typically within **7 days**).
 
-* AUD $100. 
+---
 
-**Consumer guarantees**. Where the Australian Consumer Law applies and our services to you are not of a kind ordinarily acquired for personal, domestic, or household use or consumption, our liability for failure to comply with a consumer guarantee is limited, at our option, to: 
+# Disclaimers & Limitation of Liability
 
-* supplying the services again; or 
+## Platform Provided "As Is"
 
-* paying the cost of having the services supplied again. 
+Subject to non-excludable consumer guarantees under the Australian Consumer Law, the Platform is provided on an "as is" and "as available" basis without warranties of uninterrupted or error-free uptime.
 
-Where you are a Consumer or Small Business Customer within the meaning of the Australian Consumer Law, consumer guarantees apply to the Platform and, in certain circumstances, to Services facilitated through the Platform. Our liability for breach of consumer guarantees cannot be excluded but may be limited as set out in this section 16. For business-to-business transactions (where both parties are businesses and consumer guarantees do not apply), our liability is limited as set out in section 16.
+## Exclusion of Third-Party & Indirect Service Loss
+
+To the maximum extent permitted by law (and except to the extent caused by Help Nearby's own negligence, fraud, or breach of these Terms), Help Nearby is not liable for:
+
+* any act, omission, workmanship, defect, delay, no-show, or cancellation by a Service Provider or Customer;
+* personal injury, death, or property damage occurring at or in connection with a Job;
+* non-compliance by a Service Provider with trade licensing, residential building contract/deposit caps, workplace surveillance, tax/GST, Privacy Act, or Spam Act obligations;
+* outputs, hallucinations, unauthorised prompts, or downtime of third-party External AI Clients connected by a Service Provider; or
+* outages, bank clearing delays, or payment holds caused by banks, telecommunications carriers, or Stripe.
+
+## Aggregate Liability Cap
+
+To the maximum extent permitted by law, and subject always to non-excludable rights and remedies under the Australian Consumer Law, Help Nearby's total aggregate liability to you for all claims arising out of or in connection with the Platform or these Terms in any 12-month period is limited to the **greater** of:
+
+* the total subscription and platform fees paid by you to Help Nearby in the **6 months** preceding the event giving rise to the claim; and
+* **AUD \$100**.
+
+## Limitation of Remedies Under ACL Section 64A
+
+Where the Australian Consumer Law applies and our Platform software services are **not** of a kind ordinarily acquired for personal, domestic, or household use or consumption, our liability for a failure to comply with a consumer guarantee (other than guarantees under sections 51, 52, or 53 of the ACL) is limited, at our option (where it is fair and reasonable to do so under section 64A of the ACL), to:
+
+* supplying the relevant Platform services again; or
+* paying the cost of having the relevant Platform services supplied again.
 
 ---
 
 # Indemnity
 
-You agree to indemnify and hold harmless Help Nearby and its directors, officers, employees, and contractors from and against any loss, damage, liability, cost, or expense (including reasonable legal fees) arising out of or in connection with: 
+You agree to indemnify Help Nearby and its directors, officers, and employees against reasonably foreseeable losses, liabilities, third-party claims, chargeback shortfalls, and reasonable legal costs directly caused by:
 
-* your breach of these Terms or any other policy we publish; 
+* your breach of these Terms or applicable law (including trade licensing, state residential building deposit/contract laws, card surcharging prohibitions, workplace surveillance laws, ATO tax/GST rules, the *Privacy Act 1988* (Cth), or the *Spam Act 2003* (Cth));
+* any Job, Quote, Provider Terms, warranty, or Services you offer, perform, or receive; or
+* your negligent, fraudulent, or wilful misconduct.
 
-* any Job, including any claim by a Service Provider, Customer, or third party relating to the Services you provide or receive; 
-
-* your violation of any law or the rights of any third party; or 
-
-* your negligent, reckless, or intentional conduct. 
-
-This indemnity is reduced to the extent that the loss is caused by Help Nearby’s own negligent or unlawful conduct. 
-
-Indemnity is limited to losses caused by the user’s breach, negligence, or unlawful conduct, and reasonably foreseeable losses. 
+Your indemnity obligation is proportionally reduced to the extent that any loss or claim was caused or contributed to by Help Nearby's own negligence, breach of these Terms, or unlawful conduct.
 
 ---
 
-# Termination
+# Suspension, Termination & Account Closure
 
-We may suspend or terminate your access to the Platform (in whole or in part) at any time, with or without notice, if we reasonably believe that you have breached these Terms, pose a risk to other Users or to Help Nearby, or where we are required to do so by law or a regulator. 
+## By You
 
-You may stop using the Platform at any time and may close your Account as described in section 4.4. On termination: 
+You may stop using the Platform, revoke External AI Client connections, or close your Account at any time via **Profile / Account Settings -> Delete Account** (on web or mobile) or by emailing [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au). Account closure is temporarily blocked only while any owned Business Workspace or Customer Account has **active, held, or disputed bookings**, **active or in-progress jobs**, **unpaid issued invoices**, or **pending/processing weekly payouts**. Closing your Account automatically suppresses any secondary trading-name profiles under your ownership so they do not remain live orphaned listings, and does not extinguish existing refund, negative-balance, or chargeback reimbursement obligations already incurred. **We strongly recommend exporting your Tax & BAS CSVs, Invoices, and client records before closing your Account.**
 
-* your right to access and use the Platform immediately ceases; 
+## By Help Nearby
 
-* we may retain and use your information as required or permitted by law, including for dispute resolution, legal compliance, and record‑keeping; and 
-
-* all sections and any other provisions which by their nature should survive, will continue to apply. 
-
-If you feel that you have been unfairly suspended/terminated for reasons other than safety/fraud/legal obligations please contact us at contact@helpnearby.com.au to discuss your suspension/termination. 
+* **Immediate action for urgent risks:** We may suspend or terminate your Account or Stripe payout access immediately where reasonably necessary to prevent fraud, money laundering, unlawful card testing, serious safety or privacy harm, excessive chargebacks, or where required by Stripe, a court, or a government regulator.
+* **Notice and opportunity to remedy:** For non-urgent breaches capable of remedy, we will give you written notice specifying the breach and at least **14 days** to remedy it before suspending or terminating your Account.
+* **Right of review:** If you believe a suspension or termination decision was made in error, you may request an internal review by emailing [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au).
 
 ---
 
-# Governing Law
+# Dispute Resolution & Governing Law
 
-These Terms are governed by the laws of New South Wales, Australia. You submit to the non‑exclusive jurisdiction of the courts of New South Wales and the courts of appeal from them.
+## Disputes Between Service Providers and Customers
 
----
+Because contracts for Services are formed directly between the Service Provider and Customer, any dispute regarding workmanship, scope, attendance, deposits, or invoices should first be raised directly between the Customer and Service Provider using the approved Quote Link snapshot, checklists, and timestamped job photos. Where a payment error or unresponsive party is involved, either party may request limited administrative assistance in accordance with our **Cancellation & Refund Policy**.
 
-# Dispute Resolution
+## Complaints About Help Nearby
 
-**Between Users**. Customers and Service Providers should first attempt to resolve any dispute between themselves. The Platform provides tools (including messaging and Job records) to assist with this. 
+If you have a complaint or dispute with Help Nearby regarding the Platform, payouts, or these Terms, please email [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au). We aim to acknowledge complaints within **3 business days** and provide a written resolution within **30 business days**. Nothing in these Terms prevents you from contacting NSW Fair Trading, your state or territory consumer protection agency, the ACCC, the OAIC ([https://www.oaic.gov.au/](https://www.oaic.gov.au/)), or a court or tribunal of competent jurisdiction.
 
-**Help Nearby assistance**. If you are unable to resolve a dispute directly, you may contact us for limited assistance. We may, at our discretion: 
+## Governing Law
 
-* review relevant Job information, photos taken during or after the job and messages; and 
-
-* make a determination for the purposes of processing refunds, releasing Booking Amounts through our payment provider, or taking account-related actions. 
-
-Any determination we make is solely for the operation of the Platform and does not amount to legal advice or a binding decision on the parties’ rights outside the Platform. 
-
-**Legal proceedings**. Nothing in this section prevents either party from seeking urgent injunctive relief or commencing legal proceedings where appropriate. 
-
-If you are not satisfied with our resolution of a complaint, you may: 
-
-* lodge a complaint with the NSW Fair Trading or your state consumer protection agency; 
-
-* contact the Australian Competition and Consumer Commission (ACCC); 
-
-* seek independent legal advice; or 
-
-* commence proceedings in a court or tribunal of competent jurisdiction. 
-
-For privacy-related complaints, you may contact the Office of the Australian Information Commissioner (OAIC) at www.oaic.gov.au.  
-
-Help Nearby is committed to resolving disputes fairly and efficiently. We will provide our final response to complaints within 30 business days where practicable. 
+These Terms are governed by the laws of **New South Wales, Australia**, and each party submits to the non-exclusive jurisdiction of the courts of New South Wales and courts hearing appeals from them.
 
 ---
 
-# Accessibility 
+# Accessibility & Force Majeure
 
-Help Nearby is committed to ensuring the Platform is accessible to people with disabilities. We aim to meet Web Content Accessibility Guidelines (WCAG) 2.1 Level AA standards. 
+## Accessibility
 
-If you experience accessibility barriers, please contact us at contact@helpnearby.com.au and we will work with you to provide the information or service you need in an alternative format. 
+Help Nearby aims to align with Web Content Accessibility Guidelines (WCAG) 2.1 Level AA standards. If you encounter an accessibility barrier on the Platform, contact [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au) and we will work with you reasonably to assist.
 
----
+## Force Majeure
 
-# Force Majeure 
-
-Neither party is liable for any failure or delay in performing its obligations (other than payment obligations) where such failure or delay results from events beyond reasonable control, including: 
-
-* natural disasters, pandemics, or government emergency declarations; 
-
-* failure of third-party infrastructure (including Stripe, cloud services, or telecommunications); 
-
-* strikes, industrial action, or civil unrest; or 
-
-* acts of war or terrorism. 
-
-The affected party must promptly notify the other party and use reasonable efforts to minimise the impact. If a force majeure event continues for more than 30 days, either party may terminate the affected Booking or service. 
+Neither party is liable for any delay or failure to perform its non-payment obligations caused by events beyond its reasonable control (including bushfires, floods, severe storms, telecommunications or power failures, cloud hosting or Stripe outages, industrial action, or government emergencies), provided the affected party takes reasonable steps to mitigate the impact.
 
 ---
 
 # Contact Information
 
-If you have any questions about these Terms or the Platform, or wish to make a complaint, please contact us:
-
 **Help Nearby Pty Ltd** \
-Unit 2201, \
-10 Atchison Street \
+ACN 692 636 963 / ABN 97 692 636 963 \
+Unit 2201, 10 Atchison Street \
 St Leonards NSW 2065 \
 Australia
 
-Email: [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au)
+Email: [contact@helpnearby.com.au](mailto:contact@helpnearby.com.au) \
+Support: [support@helpnearby.com.au](mailto:support@helpnearby.com.au)
 
 ---
 
